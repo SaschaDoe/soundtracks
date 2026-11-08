@@ -1,7 +1,11 @@
 # Soundtrack-Quiz
 
-Statische Web-App (GitHub Pages, kein Build) für Soundtrack-Quizabende.
-Repo: https://github.com/SaschaDoe/soundtracks – Live: https://saschadoe.github.io/soundtracks/
+Statische Web-App (kein Build) für Soundtrack-Quizabende.
+Repo: https://github.com/SaschaDoe/soundtracks – Live (GitHub Pages): https://saschadoe.github.io/soundtracks/
+
+**Netlify:** `netlify.toml` ist fertig (Publish-Verzeichnis = Repo-Wurzel, kein Build). Mit dem GitHub-Repo verknüpft
+deployt Netlify automatisch bei jedem Push – also auch nach `publish --push`. `drafts/`, `scripts/` und `CLAUDE.md`
+liefern dort 404. Lokal testen: `netlify dev --offline --dir .` (Port 8888).
 
 - `index.html`, `style.css`, `app.js` – die App (Vanilla JS, YouTube IFrame API)
 - `lists/*.json` – veröffentlichte Listen, `lists/index.json` wird vom Skript generiert (nie von Hand pflegen)

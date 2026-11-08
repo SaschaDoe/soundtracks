@@ -169,7 +169,7 @@ async function publish(file, { push = false, force = false } = {}) {
       console.log('(nichts Neues zu committen)');
     }
     git('push');
-    console.log('Gepusht – GitHub Pages ist in ca. 1 Minute aktuell.');
+    console.log('Gepusht – Netlify / GitHub Pages sind in ca. 1 Minute aktuell.');
   }
 }
 

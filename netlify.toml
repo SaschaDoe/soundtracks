@@ -1,0 +1,41 @@
+# Netlify: statische Seite ohne Build-Schritt – das Repo-Wurzelverzeichnis wird direkt ausgeliefert.
+[build]
+  publish = "."
+  command = ""
+
+# Listen nie cachen, damit neu hochgeladene Listen sofort erscheinen
+[[headers]]
+  for = "/lists/*"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # YouTube-Einbettungen brauchen einen Referrer (sonst Fehler 150/153 bei manchen Videos)
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/*.webmanifest"
+  [headers.values]
+    Content-Type = "application/manifest+json"
+
+# Arbeitsdateien nicht öffentlich ausliefern
+[[redirects]]
+  from = "/drafts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/404.html"
+  status = 404
+  force = true

@@ -1,0 +1,154 @@
+{
+  "title": "Legendäre Trailer-Musik",
+  "theme": "trailer-musik",
+  "description": "Stücke, die durch Film- und Spieletrailer berühmt wurden – von Arthas bis Ultron.",
+  "tracks": [
+    {
+      "work": "World of Warcraft: Wrath of the Lich King",
+      "title": "Arthas, My Son",
+      "type": "Spiel (Cinematic)",
+      "year": 2008,
+      "composer": "Neal Acree",
+      "url": "https://www.youtube.com/watch?v=ZRsToniFCYo",
+      "start": 0,
+      "hint": "Ein Vater, ein Sohn – und eine verfluchte Klinge im ewigen Eis.",
+      "trivia": [
+        "Läuft im Intro-Cinematic der zweiten WoW-Erweiterung, in dem König Terenas zu seinem Sohn Arthas spricht.",
+        "Neal Acree ließ die Hauptmelodie zuerst von einem Tenor einsingen und wechselte dann zu einem Knabensopran.",
+        "Linkin-Park-Mitgründer Mike Shinoda veröffentlichte 2022 eine eigene Version des Stücks."
+      ]
+    },
+    {
+      "work": "Der Herr der Ringe: Die zwei Türme (Trailer)",
+      "workOriginal": "The Lord of the Rings: The Two Towers",
+      "title": "Requiem for a Tower",
+      "type": "Film-Trailer",
+      "year": 2002,
+      "composer": "Clint Mansell, arr. Simone Benyacar, Dan Nielsen & Veigar Margeirsson",
+      "url": "https://www.youtube.com/watch?v=WXc-dx-CqSI",
+      "start": 0,
+      "hint": "Das Original stammt aus einem ganz anderen, sehr düsteren Film von 2000.",
+      "trivia": [
+        "Eine Orchesterfassung von „Lux Aeterna“ aus „Requiem for a Dream“, für den Trailer mit 40 Musikern und 20 Chorstimmen neu eingespielt.",
+        "Die Trailerfassung war nie zur Veröffentlichung gedacht und erschien erst später, weil so viele Fans danach fragten.",
+        "Diese Aufnahme ist eine Neueinspielung von London Music Works."
+      ]
+    },
+    {
+      "work": "Gears of War (Trailer)",
+      "title": "Mad World",
+      "type": "Spiel-Trailer",
+      "year": 2006,
+      "composer": "Roland Orzabal (Tears for Fears), gesungen von Gary Jules",
+      "url": "https://www.youtube.com/watch?v=etSbOs3aUqI",
+      "start": 0,
+      "hint": "Ein einsamer Soldat in einer zerstörten Stadt – und ein leises Klavier.",
+      "trivia": [
+        "Das Original ist ein Tears-for-Fears-Song von 1982; die langsame Klavierversion von Michael Andrews und Gary Jules entstand für „Donnie Darko“ (2001).",
+        "Der Gears-of-War-Trailer zeigte brutale Action zu einer melancholischen Ballade und wurde damit zum Vorbild für viele spätere Trailer."
+      ]
+    },
+    {
+      "work": "Inception (Trailer)",
+      "title": "Mind Heist",
+      "type": "Film-Trailer",
+      "year": 2010,
+      "composer": "Zack Hemsey",
+      "url": "https://www.youtube.com/watch?v=QpR4p41F8G4",
+      "start": 0,
+      "hint": "Träume in Träumen – aber die Musik ist NICHT von Hans Zimmer.",
+      "trivia": [
+        "Viele halten das Stück für Hans Zimmers Filmmusik, dabei hat Zack Hemsey es eigens für den Trailer geschrieben.",
+        "Es steht nicht auf dem offiziellen Soundtrack-Album des Films.",
+        "Der Trailer machte das dröhnende „BRAAAM“ berühmt, das danach in unzähligen Trailern nachgeahmt wurde."
+      ]
+    },
+    {
+      "work": "Logan – The Wolverine (Trailer)",
+      "workOriginal": "Logan",
+      "title": "Hurt",
+      "type": "Film-Trailer",
+      "year": 2016,
+      "composer": "Trent Reznor, gesungen von Johnny Cash",
+      "url": "https://www.youtube.com/watch?v=8AHCfZTRGiI",
+      "start": 0,
+      "hint": "Ein gealterter Held mit Klauen – und eine Country-Legende.",
+      "trivia": [
+        "Das Original ist von Nine Inch Nails (1994); Johnny Cash nahm seine Version 2002 kurz vor seinem Tod auf.",
+        "Der melancholische Trailer setzte den Ton für Hugh Jackmans Abschied von der Wolverine-Rolle."
+      ]
+    },
+    {
+      "work": "The Social Network (Trailer)",
+      "title": "Creep (Chor-Version)",
+      "type": "Film-Trailer",
+      "year": 2010,
+      "composer": "Radiohead, gesungen von Scala & Kolacny Brothers",
+      "url": "https://www.youtube.com/watch?v=rgQ_dCsbsaE",
+      "start": 0,
+      "hint": "Ein Mädchenchor singt einen Rocksong – im Trailer zu einem Film über ein soziales Netzwerk.",
+      "trivia": [
+        "Scala ist ein belgischer Mädchenchor, geleitet von den Brüdern Stijn und Steven Kolacny.",
+        "Das Original ist Radioheads Debütsingle von 1992.",
+        "Der Trailer zu David Finchers Facebook-Film löste eine regelrechte Welle von Trailern mit langsamen, gespenstischen Coverversionen aus."
+      ]
+    },
+    {
+      "work": "Diverse Trailer",
+      "title": "Heart of Courage",
+      "type": "Trailer-Musik",
+      "year": 2008,
+      "composer": "Thomas Bergersen (Two Steps From Hell)",
+      "url": "https://www.youtube.com/watch?v=K2iC1aCPbKA",
+      "start": 0,
+      "hint": "Kein Film-Soundtrack, sondern Musik einer Firma, die nur für Trailer komponiert.",
+      "trivia": [
+        "Two Steps From Hell schrieb ursprünglich nur Musik für Trailer; das Stück stand zuerst auf einem Demo-Album für Filmstudios (2008).",
+        "Öffentlich erschien es erst 2010 auf dem Album „Invincible“.",
+        "Es lief unter anderem im Trailer zu „Die Chroniken von Narnia: Die Reise auf der Morgenröte“."
+      ]
+    },
+    {
+      "work": "The Elder Scrolls V: Skyrim (Trailer)",
+      "title": "Dragonborn",
+      "type": "Spiel-Trailer",
+      "year": 2010,
+      "composer": "Jeremy Soule",
+      "url": "https://www.youtube.com/watch?v=813-3iL5OsE",
+      "start": 0,
+      "trivia": [
+        "Die Welt hörte das Stück zum ersten Mal im Enthüllungstrailer von Skyrim im Dezember 2010.",
+        "Der Männerchor singt in Dovahzul, der erfundenen Drachensprache des Spiels."
+      ]
+    },
+    {
+      "work": "Star Wars: Episode I – Die dunkle Bedrohung (Trailer)",
+      "workOriginal": "Star Wars: Episode I – The Phantom Menace",
+      "title": "Duel of the Fates",
+      "type": "Film-Trailer",
+      "year": 1999,
+      "composer": "John Williams",
+      "url": "https://www.youtube.com/watch?v=s1R1M-szuUo",
+      "start": 0,
+      "trivia": [
+        "Der Chortext basiert auf dem walisischen Gedicht „Cad Goddeu“, das ins Sanskrit übersetzt wurde.",
+        "1999 kauften Fans Kinokarten für andere Filme (z. B. „Rendezvous mit Joe Black“), nur um den Trailer zu sehen, und gingen danach wieder."
+      ]
+    },
+    {
+      "work": "Avengers: Age of Ultron (Teaser)",
+      "title": "I've Got No Strings",
+      "type": "Film-Trailer",
+      "year": 2014,
+      "composer": "Leigh Harline & Ned Washington",
+      "url": "https://www.youtube.com/watch?v=Idls2Bv3OAY",
+      "start": 0,
+      "hint": "Ein fröhliches Lied einer Holzpuppe, das im Trailer plötzlich bedrohlich wirkt.",
+      "trivia": [
+        "Das Lied stammt aus Disneys „Pinocchio“ (1940) – zu hören ist hier das Original.",
+        "Im Teaser wurde es verlangsamt und unheimlich gesungen, unterlegt von James Spaders Stimme als Ultron.",
+        "Der Teaser war vorab online geleakt, deshalb veröffentlichte Marvel ihn früher als geplant."
+      ]
+    }
+  ]
+}
