@@ -1,7 +1,7 @@
 # Soundtrack-Quiz
 
 Statische Web-App (GitHub Pages, kein Build) für Soundtrack-Quizabende.
-Live: https://saschadoe.github.io/soundtrack-quiz/
+Repo: https://github.com/SaschaDoe/soundtracks – Live: https://saschadoe.github.io/soundtracks/
 
 - `index.html`, `style.css`, `app.js` – die App (Vanilla JS, YouTube IFrame API)
 - `lists/*.json` – veröffentlichte Listen, `lists/index.json` wird vom Skript generiert (nie von Hand pflegen)
@@ -23,7 +23,7 @@ Live: https://saschadoe.github.io/soundtrack-quiz/
    Gesperrte Tracks ersetzen, bevor die Liste gezeigt wird.
 5. Liste im Chat als kompakte Tabelle zeigen (Nr, Werk, Stück, Komponist/Jahr, Link). Sascha ändert → Entwurf anpassen.
 6. Erst wenn Sascha sagt „passt / hochladen“: `node scripts/quiz.mjs publish drafts/<datei>.json --push`.
-   Danach den Link zur Liste nennen: `https://saschadoe.github.io/soundtrack-quiz/#/liste/<id>` (Pages braucht ~1 Min).
+   Danach den Link zur Liste nennen: `https://saschadoe.github.io/soundtracks/#/liste/<id>` (Pages braucht ~1 Min).
    Erneutes Publish desselben Entwurfs überschreibt die Liste (id steht dann im Entwurf).
 
 ## Listenformat
