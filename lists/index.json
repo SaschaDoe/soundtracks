@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-08T16:48:03.851Z",
+  "updated": "2026-11-15T16:11:01.110Z",
   "lists": [
+    {
+      "id": "2026-11-15-heist",
+      "title": "Heist – Der große Coup",
+      "description": "Meisterdiebe, Tresore und perfekte Pläne – Soundtracks aus Heist-Filmen, -Serien und -Spielen.",
+      "created": "2026-11-15",
+      "count": 14
+    },
     {
       "id": "2026-11-08-drachen",
       "title": "Drachen",

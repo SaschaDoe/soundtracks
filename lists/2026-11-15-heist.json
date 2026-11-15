@@ -1,0 +1,234 @@
+{
+  "title": "Heist – Der große Coup",
+  "theme": "heist",
+  "description": "Meisterdiebe, Tresore und perfekte Pläne – Soundtracks aus Heist-Filmen, -Serien und -Spielen.",
+  "tracks": [
+    {
+      "work": "Der rosarote Panther",
+      "workOriginal": "The Pink Panther",
+      "title": "The Pink Panther Theme",
+      "type": "Film",
+      "year": 1963,
+      "composer": "Henry Mancini",
+      "url": "https://www.youtube.com/watch?v=wDoDYEFIMas",
+      "start": 0,
+      "trivia": [
+        "Der „rosarote Panther“ ist im Film kein Tier, sondern ein riesiger Diamant, hinter dem ein Meisterdieb her ist.",
+        "Das berühmte Tenorsaxofon-Solo spielte Plas Johnson.",
+        "Die Zeichentrickfigur wurde nur für den Vorspann erfunden – und war so beliebt, dass sie eine eigene Serie bekam."
+      ],
+      "duration": 161
+    },
+    {
+      "work": "Ocean's Eleven",
+      "title": "$160 Million Chinese Man",
+      "type": "Film",
+      "year": 2001,
+      "composer": "David Holmes",
+      "url": "https://www.youtube.com/watch?v=Q2XVXqYWEMA",
+      "start": 0,
+      "hint": "Elf Leute, drei Casinos, eine Nacht in Las Vegas.",
+      "trivia": [
+        "David Holmes ist eigentlich DJ aus Belfast; für Regisseur Steven Soderbergh hatte er schon „Out of Sight“ vertont.",
+        "Der Film ist ein Remake von „Frankie und seine Spießgesellen“ (1960) mit Frank Sinatra und dem Rat Pack.",
+        "In der Schlussszene am Bellagio-Brunnen läuft dagegen Debussys „Clair de Lune“."
+      ],
+      "duration": 250
+    },
+    {
+      "work": "Haus des Geldes",
+      "workOriginal": "La casa de papel",
+      "title": "My Life Is Going On",
+      "type": "Serie",
+      "year": 2017,
+      "composer": "Manel Santisteban (Gesang: Cecilia Krull)",
+      "url": "https://www.youtube.com/watch?v=9KKqFjCpPL4",
+      "start": 0,
+      "trivia": [
+        "Die Serie lief zuerst beim spanischen Sender Antena 3, bevor Netflix sie weltweit bekannt machte.",
+        "Die Räuber tragen rote Overalls und Dalí-Masken und nennen sich nach Städten: Tokio, Berlin, Nairobi …",
+        "Das zweite Markenzeichen der Serie ist das italienische Partisanenlied „Bella Ciao“."
+      ],
+      "duration": 213
+    },
+    {
+      "work": "Ant-Man",
+      "title": "Theme from Ant-Man",
+      "type": "Film",
+      "year": 2015,
+      "composer": "Christophe Beck",
+      "url": "https://www.youtube.com/watch?v=O_5NwVy8L5M",
+      "start": 0,
+      "hint": "Ein Superheldenfilm, der eigentlich ein Einbruchsfilm ist.",
+      "trivia": [
+        "Scott Lang ist ein Einbrecher, der frisch aus dem Gefängnis kommt – der ganze Film ist als Heist-Komödie angelegt.",
+        "Christophe Beck schrieb auch die Filmmusik zu „Die Eiskönigin“ und „Hangover“.",
+        "Ursprünglich sollte Edgar Wright Regie führen; nach seinem Ausstieg 2014 übernahm Peyton Reed."
+      ],
+      "duration": 166
+    },
+    {
+      "work": "Die Olsenbande",
+      "workOriginal": "Olsen-banden",
+      "title": "Titelmelodie",
+      "type": "Film",
+      "year": 1968,
+      "composer": "Bent Fabricius-Bjerre",
+      "url": "https://www.youtube.com/watch?v=JsfqN6M5vdQ",
+      "start": 0,
+      "hint": "„Ich habe einen Plan!“",
+      "trivia": [
+        "Dänische Filmreihe mit 14 Filmen (1968–1998), die vor allem in der DDR Kult wurde – „Mächtig gewaltig, Egon!“",
+        "Egon Olsen knackt am liebsten Tresore der Marke „Franz Jäger, Berlin“.",
+        "Der Komponist hatte als „Bent Fabric“ mit „Alley Cat“ einen Welthit und gewann dafür einen Grammy."
+      ],
+      "duration": 196
+    },
+    {
+      "work": "Inception",
+      "title": "Time",
+      "type": "Film",
+      "year": 2010,
+      "composer": "Hans Zimmer",
+      "url": "https://www.youtube.com/watch?v=c56t7upa8Bk",
+      "start": 0,
+      "hint": "Hier wird nichts gestohlen, sondern etwas hineingelegt.",
+      "trivia": [
+        "Ein Heist-Film im Kopf: Das Team bricht in Träume ein – diesmal, um eine Idee einzupflanzen statt eine zu stehlen.",
+        "Die Gitarre auf dem Soundtrack spielt Johnny Marr von The Smiths.",
+        "Die wuchtigen Bläser des Scores gehen auf Édith Piafs „Non, je ne regrette rien“ zurück – stark verlangsamt."
+      ],
+      "duration": 276
+    },
+    {
+      "work": "Lupin III",
+      "workOriginal": "Rupan Sansei",
+      "title": "Theme from Lupin III '80",
+      "type": "Anime",
+      "year": 1977,
+      "composer": "Yuji Ohno",
+      "url": "https://www.youtube.com/watch?v=mujtQQENbnA",
+      "start": 0,
+      "trivia": [
+        "Lupin III. ist der Enkel des französischen Romandiebs Arsène Lupin; die Manga-Vorlage von Monkey Punch erschien ab 1967.",
+        "Yuji Ohno schrieb das Thema 1977 für die zweite TV-Serie; es gibt unzählige Neufassungen – diese ist die von 1980.",
+        "Hayao Miyazaki gab mit dem Lupin-Film „Das Schloss des Cagliostro“ (1979) sein Kinodebüt als Regisseur."
+      ],
+      "duration": 221
+    },
+    {
+      "work": "Charlie staubt Millionen ab",
+      "workOriginal": "The Italian Job",
+      "title": "Getta Bloomin' Move On! (The Self Preservation Society)",
+      "type": "Film",
+      "year": 1969,
+      "composer": "Quincy Jones",
+      "url": "https://www.youtube.com/watch?v=92Dqy3YWblQ",
+      "start": 0,
+      "hint": "Drei Mini Cooper und ein Stau in Turin.",
+      "trivia": [
+        "Der Text steckt voller Cockney-Reimslang; im Chor singt auch Hauptdarsteller Michael Caine mit.",
+        "Die Beute – Gold im Wert von vier Millionen Dollar – wird in drei Mini Coopern durch Turin gefahren.",
+        "Der Film endet buchstäblich mit einem Cliffhanger: Der Bus mit dem Gold hängt über einem Abgrund."
+      ],
+      "duration": 236
+    },
+    {
+      "work": "Payday 2",
+      "title": "Razormind",
+      "type": "Spiel",
+      "year": 2013,
+      "composer": "Simon Viklund",
+      "url": "https://www.youtube.com/watch?v=_Fl_LJBixfg",
+      "start": 0,
+      "trivia": [
+        "Koop-Shooter des schwedischen Studios Overkill, in dem man als Bande mit Clownsmasken Banken ausraubt.",
+        "Die Musik passt sich dem Spielverlauf an – von leisem Schleichen bis zum Polizeisturm.",
+        "Komponist Simon Viklund spricht im Spiel auch Bain, den Kontaktmann der Crew."
+      ],
+      "duration": 274
+    },
+    {
+      "work": "Der Clou",
+      "workOriginal": "The Sting",
+      "title": "The Entertainer",
+      "type": "Film",
+      "year": 1973,
+      "composer": "Scott Joplin (Bearbeitung: Marvin Hamlisch)",
+      "url": "https://www.youtube.com/watch?v=vsFGcPujqKE",
+      "start": 0,
+      "trivia": [
+        "Streng genommen ein Trickbetrüger- statt Einbruchsfilm – mit Paul Newman und Robert Redford, ausgezeichnet mit sieben Oscars.",
+        "Scott Joplin schrieb den Ragtime schon 1902; der Film spielt aber 1936, als Ragtime längst aus der Mode war.",
+        "Durch den Film wurde das Stück 1974 ein Hit und löste ein Ragtime-Revival aus."
+      ],
+      "duration": 183
+    },
+    {
+      "work": "Persona 5",
+      "title": "Life Will Change",
+      "type": "Spiel",
+      "year": 2016,
+      "composer": "Shoji Meguro (Gesang: Lyn)",
+      "url": "https://www.youtube.com/watch?v=2AWc3DRmj1U",
+      "start": 0,
+      "trivia": [
+        "Die „Phantomdiebe“ dringen in die Paläste im Inneren korrupter Erwachsener ein und stehlen deren „Schatz“.",
+        "Das Stück läuft, sobald die Vorwarnkarte verschickt ist und der eigentliche Coup beginnt.",
+        "Der Held trägt den Codenamen Joker und trat später auch in „Super Smash Bros. Ultimate“ an."
+      ],
+      "duration": 262
+    },
+    {
+      "work": "Die Unfassbaren – Now You See Me",
+      "workOriginal": "Now You See Me",
+      "title": "Now You See Me",
+      "type": "Film",
+      "year": 2013,
+      "composer": "Brian Tyler",
+      "url": "https://www.youtube.com/watch?v=ei4eH-aYiRo",
+      "start": 0,
+      "hint": "Bankraub als Zaubertrick.",
+      "trivia": [
+        "Vier Magier, die „vier Reiter“, rauben während einer Show in Las Vegas scheinbar eine Bank in Paris aus.",
+        "Brian Tyler vertonte auch mehrere „Fast & Furious“-Filme und „Iron Man 3“."
+      ],
+      "duration": 125
+    },
+    {
+      "work": "Ich – Einfach unverbesserlich",
+      "workOriginal": "Despicable Me",
+      "title": "Despicable Me",
+      "type": "Animationsfilm",
+      "year": 2010,
+      "composer": "Pharrell Williams",
+      "url": "https://www.youtube.com/watch?v=axbUCR1nKRA",
+      "start": 0,
+      "hint": "Der größte Coup aller Zeiten: Hier soll der Mond gestohlen werden.",
+      "trivia": [
+        "Superschurke Gru will den Mond schrumpfen und stehlen – mit Hilfe seiner Minions.",
+        "Erster Kinofilm des Studios Illumination.",
+        "Pharrell Williams schrieb auch für die Fortsetzungen Songs – darunter den Welthit „Happy“ aus Teil 2."
+      ],
+      "duration": 256
+    },
+    {
+      "work": "Mission: Impossible",
+      "workOriginal": "Mission: Impossible (dt. Serientitel: Kobra, übernehmen Sie)",
+      "title": "Mission: Impossible Theme",
+      "type": "Serie / Film",
+      "year": 1966,
+      "composer": "Lalo Schifrin",
+      "url": "https://www.youtube.com/watch?v=O07WucFwdq8",
+      "start": 0,
+      "trivia": [
+        "Geschrieben 1966 für die TV-Serie, die in Deutschland „Kobra, übernehmen Sie“ hieß.",
+        "Das Thema steht im ungewöhnlichen 5/4-Takt.",
+        "Im ersten Kinofilm (1996) seilt sich Tom Cruise in den Tresorraum der CIA-Zentrale ab – eine der berühmtesten Einbruchsszenen überhaupt."
+      ],
+      "duration": 153
+    }
+  ],
+  "created": "2026-11-15",
+  "id": "2026-11-15-heist"
+}
