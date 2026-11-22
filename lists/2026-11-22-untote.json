@@ -1,0 +1,248 @@
+{
+  "title": "Untote",
+  "theme": "untote",
+  "description": "Zombies, Vampire, Mumien und Skelette – die schwere Runde: erst die Geheimtipps, zum Schluss die Klassiker.",
+  "tracks": [
+    {
+      "work": "Nosferatu – Phantom der Nacht",
+      "title": "Brüder des Schattens",
+      "type": "Film",
+      "year": 1979,
+      "composer": "Popol Vuh (Florian Fricke)",
+      "url": "https://www.youtube.com/watch?v=huXJ4_fJTc4",
+      "start": 0,
+      "hint": "Deutscher Vampirfilm mit Klaus Kinski.",
+      "trivia": [
+        "Werner Herzogs Neuverfilmung von Murnaus Stummfilm „Nosferatu“ (1922), mit Klaus Kinski als Graf Dracula.",
+        "Der Vorspann zeigt echte Mumien aus dem mexikanischen Guanajuato.",
+        "Die Münchner Krautrock-Band Popol Vuh vertonte mehrere Herzog-Filme, darunter „Aguirre“ und „Fitzcarraldo“."
+      ],
+      "duration": 344
+    },
+    {
+      "work": "Hellsing",
+      "title": "Logos Naki World (The World Without Logos)",
+      "type": "Anime",
+      "year": 2001,
+      "composer": "Yasushi Ishii",
+      "url": "https://www.youtube.com/watch?v=d-KxsdWX9xE",
+      "start": 0,
+      "hint": "Anime über einen Vampir, der für eine britische Organisation andere Untote jagt.",
+      "trivia": [
+        "Der Name des Vampirs Alucard ist „Dracula“ rückwärts gelesen.",
+        "Die Vorlage ist der Manga von Kouta Hirano; die Hellsing-Organisation wird von einer Nachfahrin Van Helsings geführt."
+      ],
+      "duration": 252
+    },
+    {
+      "work": "Armee der Finsternis",
+      "workOriginal": "Army of Darkness",
+      "title": "March of the Dead",
+      "type": "Film",
+      "year": 1992,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=DFZYLopg0V4",
+      "start": 0,
+      "hint": "Dritter Teil einer Horror-Reihe: Ein Mann mit Kettensäge landet im Mittelalter.",
+      "trivia": [
+        "Dritter Teil der „Tanz der Teufel“-Reihe von Sam Raimi mit Bruce Campbell als Ash.",
+        "Danny Elfman schrieb nur diesen Marsch – der restliche Score stammt von Joseph LoDuca.",
+        "Die Skelettarmee ist eine Verbeugung vor Ray Harryhausens Stop-Motion-Skeletten aus „Jason und die Argonauten“."
+      ],
+      "duration": 237
+    },
+    {
+      "work": "Zombie",
+      "workOriginal": "Dawn of the Dead",
+      "title": "L'alba dei morti viventi",
+      "type": "Film",
+      "year": 1978,
+      "composer": "Goblin",
+      "url": "https://www.youtube.com/watch?v=S9PplKd0-LY",
+      "start": 0,
+      "hint": "Der Zombiefilm im Einkaufszentrum.",
+      "trivia": [
+        "George A. Romeros zweiter Zombiefilm; die Überlebenden verschanzen sich in einem Einkaufszentrum.",
+        "Die italienische Prog-Rock-Band Goblin vertonte auch Dario Argentos „Suspiria“ und „Profondo Rosso“.",
+        "Argento war Koproduzent und schnitt eine eigene Europa-Fassung, in der die Goblin-Musik viel präsenter ist als in Romeros US-Version."
+      ],
+      "duration": 365
+    },
+    {
+      "work": "Bram Stoker's Dracula",
+      "title": "Dracula – The Beginning",
+      "type": "Film",
+      "year": 1992,
+      "composer": "Wojciech Kilar",
+      "url": "https://www.youtube.com/watch?v=kMNmL2B-rrw",
+      "start": 0,
+      "trivia": [
+        "Francis Ford Coppolas Verfilmung mit Gary Oldman als Dracula, Winona Ryder und Keanu Reeves.",
+        "Der Film gewann drei Oscars: Kostüme, Make-up und Toneffektschnitt.",
+        "Für den polnischen Komponisten Wojciech Kilar war es der internationale Durchbruch."
+      ],
+      "duration": 404
+    },
+    {
+      "work": "Dark Souls",
+      "title": "Gwyn, Lord of Cinder",
+      "type": "Spiel",
+      "year": 2011,
+      "composer": "Motoi Sakuraba",
+      "url": "https://www.youtube.com/watch?v=3bqLGebDRIY",
+      "start": 0,
+      "hint": "In diesem Spiel ist man selbst der Untote – und stirbt sehr, sehr oft.",
+      "trivia": [
+        "Die Spielfigur ist der „Auserwählte Untote“, der zu Beginn aus dem Untoten-Asyl ausbricht.",
+        "Das Stück gehört zum Endboss – statt Bombast gibt es nur ein melancholisches Klavier.",
+        "Motoi Sakuraba ist auch für die Musik der „Tales of“-Reihe und von „Golden Sun“ bekannt."
+      ],
+      "duration": 218
+    },
+    {
+      "work": "Castlevania",
+      "workOriginal": "Akumajō Dracula",
+      "title": "Vampire Killer",
+      "type": "Spiel",
+      "year": 1986,
+      "composer": "Kinuyo Yamashita",
+      "url": "https://www.youtube.com/watch?v=btgi3TPL3AE",
+      "start": 0,
+      "trivia": [
+        "Musik des ersten Levels; „Vampire Killer“ heißt auch die Peitsche, mit der Simon Belmont gegen Dracula antritt.",
+        "Im Abspann steht als Komponist das Pseudonym „James Banana“ – eine Anspielung auf James Bernard, den Komponisten der Hammer-Dracula-Filme.",
+        "In Japan heißt die Reihe „Akumajō Dracula“ – „Dämonenschloss Dracula“."
+      ],
+      "duration": 180
+    },
+    {
+      "work": "World of Warcraft: Wrath of the Lich King",
+      "title": "Arthas, My Son (Cinematic Intro)",
+      "type": "Spiel",
+      "year": 2008,
+      "composer": "Russell Brower, Neal Acree u. a.",
+      "url": "https://www.youtube.com/watch?v=ZRsToniFCYo",
+      "start": 0,
+      "hint": "Online-Rollenspiel – diese Erweiterung dreht sich um den Herrscher der Untoten.",
+      "trivia": [
+        "Musik des Intro-Trailers: Arthas erwacht auf dem Frostthron und erweckt mit seinem Schwert Frostgram einen untoten Drachen aus dem Eis.",
+        "Der Erzähler im Trailer ist Arthas' Vater, König Terenas – den Arthas einst selbst getötet hat.",
+        "Arthas wird zum Lichkönig und herrscht über die untote Geißel."
+      ],
+      "duration": 192
+    },
+    {
+      "work": "Corpse Bride – Hochzeit mit einer Leiche",
+      "workOriginal": "Tim Burton's Corpse Bride",
+      "title": "Remains of the Day",
+      "type": "Animationsfilm",
+      "year": 2005,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=0ux2MzgGQn8",
+      "start": 0,
+      "trivia": [
+        "Stop-Motion-Film von Tim Burton und Mike Johnson mit den Stimmen von Johnny Depp und Helena Bonham Carter.",
+        "Das singende Skelett Bonejangles wird von Komponist Danny Elfman selbst gesungen.",
+        "Der Song erzählt, wie die Leichenbraut Emily zu Tode kam."
+      ],
+      "duration": 207
+    },
+    {
+      "work": "Pflanzen gegen Zombies",
+      "workOriginal": "Plants vs. Zombies",
+      "title": "Zombies on Your Lawn",
+      "type": "Spiel",
+      "year": 2009,
+      "composer": "Laura Shigihara",
+      "url": "https://www.youtube.com/watch?v=0N1_0SUGlDQ",
+      "start": 0,
+      "trivia": [
+        "Laura Shigihara hat den Abspann-Song nicht nur geschrieben, sondern singt ihn auch selbst.",
+        "Das Spiel von PopCap sollte ursprünglich „Lawn of the Dead“ heißen – eine Anspielung auf „Dawn of the Dead“.",
+        "Erfunden hat es der Designer George Fan."
+      ],
+      "duration": 166
+    },
+    {
+      "work": "Game of Thrones",
+      "title": "The Night King",
+      "type": "Serie",
+      "year": 2019,
+      "composer": "Ramin Djawadi",
+      "url": "https://www.youtube.com/watch?v=k1frgt0D_f4",
+      "start": 0,
+      "hint": "Der Anführer einer Armee aus Eis und Toten.",
+      "trivia": [
+        "Läuft in der Folge „Die lange Nacht“ (Staffel 8), als der Nachtkönig in Winterfell auf Bran zugeht.",
+        "Das Klavier erinnert bewusst an „Light of the Seven“ aus dem Finale der sechsten Staffel.",
+        "Ramin Djawadi wurde in Duisburg geboren."
+      ],
+      "duration": 531
+    },
+    {
+      "work": "Beetlejuice Beetlejuice",
+      "title": "Main Title Theme",
+      "type": "Film",
+      "year": 2024,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=C9vv3-AYxkw",
+      "start": 0,
+      "trivia": [
+        "Fortsetzung von Tim Burtons „Beetlejuice“ (1988) – Michael Keaton kehrte nach 36 Jahren in die Rolle des toten „Bio-Exorzisten“ zurück.",
+        "Wer seinen Namen dreimal sagt, ruft ihn herbei – daher der doppelte Titel.",
+        "Neben Winona Ryder und Catherine O'Hara spielt Jenna Ortega mit; der Film eröffnete 2024 die Filmfestspiele von Venedig."
+      ],
+      "duration": 201
+    },
+    {
+      "work": "The Walking Dead",
+      "title": "Main Title",
+      "type": "Serie",
+      "year": 2010,
+      "composer": "Bear McCreary",
+      "url": "https://www.youtube.com/watch?v=gMs7gzFzoLU",
+      "start": 0,
+      "trivia": [
+        "Die Serie basiert auf der Comicreihe von Robert Kirkman.",
+        "Das Wort „Zombie“ fällt in der Serie nie – die Untoten heißen „Walker“ oder „Beißer“.",
+        "Bear McCreary vertonte auch „Battlestar Galactica“ und das Spiel „God of War“ (2018)."
+      ],
+      "duration": 307
+    },
+    {
+      "work": "Fluch der Karibik",
+      "workOriginal": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "title": "Moonlight Serenade",
+      "type": "Film",
+      "year": 2003,
+      "composer": "Klaus Badelt",
+      "url": "https://www.youtube.com/watch?v=YzppVuCM2ZY",
+      "start": 0,
+      "trivia": [
+        "Gehört zu der Szene, in der das Mondlicht die Crew der Black Pearl als Skelette entlarvt – sie ist durch das Aztekengold verflucht und untot.",
+        "Als Komponist steht der Frankfurter Klaus Badelt im Abspann; die Hauptthemen stammen von Produzent Hans Zimmer.",
+        "Der Film basiert auf einer Themenpark-Attraktion in Disneyland."
+      ],
+      "hint": "Im Mondlicht zeigt diese Schiffsbesatzung ihr wahres Gesicht.",
+      "duration": 129
+    },
+    {
+      "work": "Die Mumie",
+      "workOriginal": "The Mummy",
+      "title": "Imhotep",
+      "type": "Film",
+      "year": 1999,
+      "composer": "Jerry Goldsmith",
+      "url": "https://www.youtube.com/watch?v=LWly0yvaY5M",
+      "start": 0,
+      "trivia": [
+        "Abenteuerfilm von Stephen Sommers mit Brendan Fraser und Rachel Weisz; den Hohepriester Imhotep spielt Arnold Vosloo.",
+        "Lose Neuverfilmung des Universal-Klassikers von 1932 mit Boris Karloff.",
+        "Die Fortsetzung „Die Mumie kehrt zurück“ vertonte nicht mehr Goldsmith, sondern Alan Silvestri."
+      ],
+      "duration": 257
+    }
+  ],
+  "created": "2026-11-22",
+  "id": "2026-11-22-untote"
+}

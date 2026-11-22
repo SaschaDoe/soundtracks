@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-15T16:12:21.584Z",
+  "updated": "2026-11-22T16:24:00.641Z",
   "lists": [
+    {
+      "id": "2026-11-22-untote",
+      "title": "Untote",
+      "description": "Zombies, Vampire, Mumien und Skelette – die schwere Runde: erst die Geheimtipps, zum Schluss die Klassiker.",
+      "created": "2026-11-22",
+      "count": 15
+    },
     {
       "id": "2026-11-15-heist",
       "title": "Heist – Der große Coup",
