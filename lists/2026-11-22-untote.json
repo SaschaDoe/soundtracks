@@ -84,22 +84,6 @@
       "duration": 404
     },
     {
-      "work": "Dark Souls",
-      "title": "Gwyn, Lord of Cinder",
-      "type": "Spiel",
-      "year": 2011,
-      "composer": "Motoi Sakuraba",
-      "url": "https://www.youtube.com/watch?v=3bqLGebDRIY",
-      "start": 0,
-      "hint": "In diesem Spiel ist man selbst der Untote – und stirbt sehr, sehr oft.",
-      "trivia": [
-        "Die Spielfigur ist der „Auserwählte Untote“, der zu Beginn aus dem Untoten-Asyl ausbricht.",
-        "Das Stück gehört zum Endboss – statt Bombast gibt es nur ein melancholisches Klavier.",
-        "Motoi Sakuraba ist auch für die Musik der „Tales of“-Reihe und von „Golden Sun“ bekannt."
-      ],
-      "duration": 218
-    },
-    {
       "work": "Castlevania",
       "workOriginal": "Akumajō Dracula",
       "title": "Vampire Killer",
@@ -178,6 +162,22 @@
         "Ramin Djawadi wurde in Duisburg geboren."
       ],
       "duration": 531
+    },
+    {
+      "work": "Harry Potter und der Gefangene von Askaban",
+      "workOriginal": "Harry Potter and the Prisoner of Azkaban",
+      "title": "Double Trouble",
+      "type": "Film",
+      "year": 2004,
+      "composer": "John Williams",
+      "url": "https://www.youtube.com/watch?v=X7YLpHFFW64",
+      "start": 0,
+      "trivia": [
+        "Der Text stammt aus Shakespeares „Macbeth“ – es ist der Zauberspruch der drei Hexen am Kessel.",
+        "Im Film singt ihn der Hogwarts-Chor; es war John Williams' letzter Harry-Potter-Score.",
+        "Untoten-Bezug: In Hogwarts spuken Geister wie der Fast Kopflose Nick, und die Schulkutschen ziehen unsichtbar die Thestrale – Skelettpferde, die nur sieht, wer den Tod gesehen hat."
+      ],
+      "duration": 97
     },
     {
       "work": "Beetlejuice Beetlejuice",
