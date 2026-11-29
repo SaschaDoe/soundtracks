@@ -1,0 +1,266 @@
+{
+  "title": "Weihnachtsfilme",
+  "theme": "weihnachten",
+  "description": "Von „Moment, DAS ist ein Weihnachtsfilm?“ bis Glöckchen-Overkill – Soundtracks aus Weihnachtsfilmen, von schwer nach leicht.",
+  "tracks": [
+    {
+      "work": "Stirb langsam",
+      "workOriginal": "Die Hard",
+      "title": "Terrorist Entrance",
+      "type": "Film",
+      "year": 1988,
+      "composer": "Michael Kamen",
+      "url": "https://www.youtube.com/watch?v=fJo-ZYOEKZw",
+      "start": 0,
+      "hint": "Ein New Yorker Polizist besucht seine Frau auf der Firmenfeier.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Spielt komplett an Heiligabend: John McClane fliegt zur Firmen-Weihnachtsfeier seiner Frau ins Nakatomi Plaza. Dazu der Pulli mit „Now I have a machine gun. Ho-ho-ho“ und „Let It Snow“ im Abspann – trotzdem wird jedes Jahr aufs Neue darüber gestritten.",
+        "Auf Wunsch von Regisseur John McTiernan verarbeitete Michael Kamen Beethovens „Ode an die Freude“ als Thema für Hans Gruber und seine Bande.",
+        "Das Nakatomi Plaza ist in Wirklichkeit das Fox Plaza, die damals brandneue Firmenzentrale von 20th Century Fox.",
+        "Für Alan Rickman war Hans Gruber die erste Kinorolle."
+      ],
+      "duration": 246
+    },
+    {
+      "work": "Lethal Weapon – Zwei stahlharte Profis",
+      "workOriginal": "Lethal Weapon",
+      "title": "Meet Martin Riggs",
+      "type": "Film",
+      "year": 1987,
+      "composer": "Michael Kamen, Eric Clapton & David Sanborn",
+      "url": "https://www.youtube.com/watch?v=1UNBHp52KGM",
+      "start": 0,
+      "hint": "Einer der beiden ist „zu alt für diesen Scheiß“.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Spielt in den Tagen vor Weihnachten in Los Angeles: Der Vorspann läuft zu „Jingle Bell Rock“, Riggs' erster Einsatz ist ein Drogendeal auf einem Weihnachtsbaum-Verkaufsplatz, der Schlusskampf findet im lichtergeschmückten Vorgarten statt – und am Ende lädt Murtaugh Riggs zum Weihnachtsessen ein.",
+        "Eric Claptons Gitarre steht musikalisch für Riggs (Mel Gibson), David Sanborns Saxofon für Murtaugh (Danny Glover).",
+        "Drehbuchautor Shane Black lässt seine Geschichten auffallend oft an Weihnachten spielen – auch „Kiss Kiss Bang Bang“ und „Iron Man 3“."
+      ],
+      "duration": 321
+    },
+    {
+      "work": "Batmans Rückkehr",
+      "workOriginal": "Batman Returns",
+      "title": "Birth of a Penguin (Pt. II)",
+      "type": "Film",
+      "year": 1992,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=9mx4CSeqQBk",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Der ganze Film spielt in der Weihnachtszeit im verschneiten Gotham City: Der Pinguin wird als Baby an Weihnachten ausgesetzt, bei der Weihnachtsbaum-Zeremonie gibt es einen Anschlag, und am Ende wünscht Bruce Wayne „Frohe Weihnachten, Alfred“.",
+        "Regie: Tim Burton, mit Danny DeVito als Pinguin und Michelle Pfeiffer als Catwoman.",
+        "Berühmter Dialog: „Misteln können tödlich sein, wenn man sie isst.“ – „Ein Kuss kann noch tödlicher sein, wenn man ihn ernst meint.“"
+      ],
+      "duration": 190
+    },
+    {
+      "work": "Eyes Wide Shut",
+      "title": "Walzer Nr. 2",
+      "type": "Film",
+      "year": 1999,
+      "composer": "Dmitri Schostakowitsch",
+      "url": "https://www.youtube.com/watch?v=1w13q65eZnI",
+      "start": 0,
+      "hint": "Der letzte Film eines legendären Regisseurs – mit einem damals verheirateten Hollywood-Paar.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Spielt in der Vorweihnachtszeit in New York: Es beginnt mit einer Weihnachtsparty, in fast jeder Szene stehen Weihnachtsbäume oder Lichterketten, und die letzte Szene spielt beim Geschenkekauf im Spielzeugladen.",
+        "Stanley Kubricks letzter Film: Er starb im März 1999, wenige Tage nachdem er seine Schnittfassung gezeigt hatte.",
+        "Der Walzer stammt aus Schostakowitschs „Suite für Varieté-Orchester“, die lange fälschlich als „Jazz-Suite Nr. 2“ bezeichnet wurde.",
+        "Die Hauptdarsteller Tom Cruise und Nicole Kidman waren damals verheiratet."
+      ],
+      "duration": 219
+    },
+    {
+      "work": "Gremlins – Kleine Monster",
+      "workOriginal": "Gremlins",
+      "title": "The Gremlin Rag",
+      "type": "Film",
+      "year": 1984,
+      "composer": "Jerry Goldsmith",
+      "url": "https://www.youtube.com/watch?v=8zWSrT2TfBc",
+      "start": 0,
+      "hint": "Drei Regeln: kein helles Licht, kein Wasser, kein Essen nach Mitternacht.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Gizmo ist Billys Weihnachtsgeschenk, und die Gremlins verwüsten das verschneite Städtchen Kingston Falls ausgerechnet an Heiligabend – samt Weihnachtssänger-Gremlins und Kates Geschichte, warum sie Weihnachten hasst. In die Kinos kam der Film allerdings im Sommer.",
+        "Regie führte Joe Dante, das Drehbuch schrieb Chris Columbus – der später „Kevin – Allein zu Haus“ inszenierte.",
+        "Wegen „Gremlins“ und „Indiana Jones und der Tempel des Todes“ wurde 1984 in den USA die Altersfreigabe PG-13 eingeführt."
+      ],
+      "duration": 214
+    },
+    {
+      "work": "Edward mit den Scherenhänden",
+      "workOriginal": "Edward Scissorhands",
+      "title": "Ice Dance",
+      "type": "Film",
+      "year": 1990,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=fVHo4HNqKjM",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Das Finale spielt an Weihnachten: Während die Familie den Baum schmückt, schnitzt Edward einen Engel aus Eis, und Kim (Winona Ryder) tanzt in den Eisflocken – genau zu diesem Stück. Die Rahmenhandlung erklärt, warum es seitdem jedes Jahr schneit.",
+        "Die erste Zusammenarbeit von Tim Burton und Johnny Depp.",
+        "Danny Elfman bezeichnet diese Filmmusik immer wieder als eine seiner liebsten eigenen Arbeiten."
+      ],
+      "duration": 105
+    },
+    {
+      "work": "Harry Potter und der Stein der Weisen",
+      "workOriginal": "Harry Potter and the Philosopher's Stone",
+      "title": "Christmas at Hogwarts",
+      "type": "Film",
+      "year": 2001,
+      "composer": "John Williams",
+      "url": "https://www.youtube.com/watch?v=MMvfOUer3Vo",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Eher gefühlt: Die Filme laufen traditionell rund um die Feiertage im Fernsehen, und es gibt ein verschneites Weihnachten in Hogwarts – hier bekommt Harry den Tarnumhang seines Vaters geschenkt.",
+        "John Williams schrieb nur die Musik der ersten drei Filme – sein „Hedwig's Theme“ erklingt aber in allen acht.",
+        "Regisseur Chris Columbus drehte auch „Kevin – Allein zu Haus“, ebenfalls mit Musik von John Williams."
+      ],
+      "duration": 177
+    },
+    {
+      "work": "Der kleine Lord",
+      "workOriginal": "Little Lord Fauntleroy",
+      "title": "Suite (Hauptthema)",
+      "type": "Fernsehfilm",
+      "year": 1980,
+      "composer": "Allyn Ferguson",
+      "url": "https://www.youtube.com/watch?v=z0pTV7KDD4g",
+      "start": 0,
+      "hint": "Läuft jedes Jahr kurz vor Weihnachten im Ersten.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Die Geschichte endet mit einem großen Weihnachtsfest auf Schloss Dorincourt – und die ARD zeigt den Film seit 1982 jedes Jahr zur Weihnachtszeit.",
+        "Britischer Fernsehfilm mit Alec Guinness als grantigem Earl of Dorincourt und Ricky Schroder als Cedric.",
+        "Vorlage ist der Roman von Frances Hodgson Burnett (1886), die auch „Der geheime Garten“ schrieb."
+      ],
+      "duration": 457
+    },
+    {
+      "work": "Drei Haselnüsse für Aschenbrödel",
+      "workOriginal": "Tři oříšky pro Popelku",
+      "title": "Motiv I – Einleitung",
+      "type": "Film",
+      "year": 1973,
+      "composer": "Karel Svoboda",
+      "url": "https://www.youtube.com/watch?v=Qd-Nst9zKJ8",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? In der Handlung kommt Weihnachten gar nicht vor – es ist ein Wintermärchen. Zum Weihnachtsfilm macht ihn allein die Tradition: Er läuft jedes Jahr rund um die Feiertage zigfach im Fernsehen, auch in Tschechien und Norwegen.",
+        "Koproduktion der Tschechoslowakei und der DDR (DEFA), gedreht unter anderem am Schloss Moritzburg bei Dresden.",
+        "Ursprünglich war ein Sommerfilm geplant – erst aus Termingründen wurde daraus das Wintermärchen.",
+        "Karel Svoboda schrieb auch die Titelmusik zu „Die Biene Maja“ und „Wickie und die starken Männer“.",
+        "In der tschechischen Fassung singt Karel Gott zu dieser Melodie."
+      ],
+      "duration": 278
+    },
+    {
+      "work": "Liebe braucht keine Ferien",
+      "workOriginal": "The Holiday",
+      "title": "Maestro",
+      "type": "Film",
+      "year": 2006,
+      "composer": "Hans Zimmer",
+      "url": "https://www.youtube.com/watch?v=kw4hLrZAcVM",
+      "start": 0,
+      "hint": "Haustausch über die Feiertage: Los Angeles gegen englisches Cottage.",
+      "trivia": [
+        "Warum Weihnachtsfilm? Cameron Diaz und Kate Winslet tauschen über Weihnachten und Silvester ihre Häuser – und treffen auf Jude Law und Jack Black.",
+        "Jack Black spielt ausgerechnet einen Filmkomponisten; in der Videotheken-Szene hat Dustin Hoffman einen Gastauftritt.",
+        "Regie und Drehbuch: Nancy Meyers („Was das Herz begehrt“)."
+      ],
+      "duration": 234
+    },
+    {
+      "work": "Tatsächlich… Liebe",
+      "workOriginal": "Love Actually",
+      "title": "Glasgow Love Theme",
+      "type": "Film",
+      "year": 2003,
+      "composer": "Craig Armstrong",
+      "url": "https://www.youtube.com/watch?v=HcuzRep3O5w",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Der Episodenfilm von Richard Curtis zählt die Wochen bis Weihnachten herunter; die Geschichten laufen an Heiligabend zusammen – unter anderem beim Krippenspiel in der Schule.",
+        "Komponist Craig Armstrong stammt selbst aus Glasgow.",
+        "Bill Nighys abgehalfterter Rockstar singt „Christmas Is All Around“ – eine Parodie auf „Love Is All Around“, den Hit aus Curtis' „Vier Hochzeiten und ein Todesfall“.",
+        "Berühmteste Szene: die Liebeserklärung mit Papptafeln an der Haustür."
+      ],
+      "duration": 125
+    },
+    {
+      "work": "Der Polarexpress",
+      "workOriginal": "The Polar Express",
+      "title": "Suite from The Polar Express",
+      "type": "Animationsfilm",
+      "year": 2004,
+      "composer": "Alan Silvestri",
+      "url": "https://www.youtube.com/watch?v=p_1kbjw9XXA",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? An Heiligabend holt ein magischer Zug einen zweifelnden Jungen ab und bringt ihn zum Weihnachtsmann an den Nordpol.",
+        "Der erste Kinofilm, der komplett im Performance-Capture-Verfahren entstand.",
+        "Tom Hanks spielt gleich mehrere Rollen, darunter den Schaffner, den Landstreicher und den Weihnachtsmann.",
+        "Vorlage ist das Bilderbuch von Chris Van Allsburg, von dem auch „Jumanji“ stammt.",
+        "Alan Silvestri ist der Stammkomponist von Regisseur Robert Zemeckis („Zurück in die Zukunft“, „Forrest Gump“)."
+      ],
+      "duration": 361
+    },
+    {
+      "work": "Der Grinch",
+      "workOriginal": "How the Grinch Stole Christmas",
+      "title": "You're a Mean One, Mr. Grinch",
+      "type": "Film",
+      "year": 2000,
+      "composer": "Albert Hague (Text: Dr. Seuss, Gesang: Jim Carrey)",
+      "url": "https://www.youtube.com/watch?v=b-S75wrpogM",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Der grüne Griesgram will den Bewohnern von Whoville das Weihnachtsfest stehlen – samt Geschenken, Bäumen und Festessen.",
+        "Das Lied stammt aus dem Zeichentrick-Special von 1966 – dort sang es Thurl Ravenscroft, nicht Erzähler Boris Karloff, wie oft angenommen.",
+        "Jim Carrey saß für die Maske von Rick Baker täglich stundenlang im Stuhl; der Film gewann den Oscar für das beste Make-up.",
+        "Regie führte Ron Howard, die Filmmusik schrieb James Horner."
+      ],
+      "duration": 152
+    },
+    {
+      "work": "Nightmare Before Christmas",
+      "workOriginal": "The Nightmare Before Christmas",
+      "title": "Nanu? (What's This?)",
+      "type": "Animationsfilm",
+      "year": 1993,
+      "composer": "Danny Elfman (dt. Gesang: Alexander Goebel)",
+      "url": "https://www.youtube.com/watch?v=4_hNbDCDdRQ",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Jack Skellington, der Kürbiskönig von Halloween Town, entdeckt Weihnachten, lässt den Weihnachtsmann entführen und will das Fest selbst ausrichten. Ob Halloween- oder Weihnachtsfilm, ist ein Dauerstreit – dieses Lied spielt jedenfalls mitten im Weihnachtsland.",
+        "Regie führte nicht Tim Burton, sondern Henry Selick – Burton lieferte Idee und Figuren und produzierte.",
+        "Im Original singt Komponist Danny Elfman den Jack Skellington selbst; nur die Sprechstimme kommt von Chris Sarandon.",
+        "In der deutschen Fassung singt Nina Hagen die Sally.",
+        "Schon der dritte Danny-Elfman-Track in dieser Liste."
+      ],
+      "duration": 186
+    },
+    {
+      "work": "Kevin – Allein zu Haus",
+      "workOriginal": "Home Alone",
+      "title": "Main Title (Somewhere in My Memory)",
+      "type": "Film",
+      "year": 1990,
+      "composer": "John Williams",
+      "url": "https://www.youtube.com/watch?v=rQ0r-R0M0ZA",
+      "start": 0,
+      "trivia": [
+        "Warum Weihnachtsfilm? Die McCallisters fliegen über Weihnachten nach Paris und vergessen Kevin zu Hause – an Heiligabend verteidigt er das Haus gegen zwei Einbrecher.",
+        "John Williams sprang kurzfristig ein, nachdem der ursprünglich vorgesehene Komponist Bruce Broughton absagen musste.",
+        "Die Musik brachte ihm zwei Oscar-Nominierungen ein: für die Filmmusik und für den Song „Somewhere in My Memory“ (Text: Leslie Bricusse).",
+        "Der Gangsterfilm „Angels with Filthy Souls“, den Kevin schaut, existiert nicht – die Szenen wurden eigens gedreht.",
+        "Drehbuch: John Hughes, Regie: Chris Columbus."
+      ],
+      "duration": 297
+    }
+  ],
+  "created": "2026-11-29",
+  "id": "2026-11-29-weihnachten"
+}

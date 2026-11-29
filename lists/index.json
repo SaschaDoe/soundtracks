@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-22T16:42:33.695Z",
+  "updated": "2026-11-29T15:50:43.563Z",
   "lists": [
+    {
+      "id": "2026-11-29-weihnachten",
+      "title": "Weihnachtsfilme",
+      "description": "Von „Moment, DAS ist ein Weihnachtsfilm?“ bis Glöckchen-Overkill – Soundtracks aus Weihnachtsfilmen, von schwer nach leicht.",
+      "created": "2026-11-29",
+      "count": 15
+    },
     {
       "id": "2026-11-22-untote",
       "title": "Untote",
