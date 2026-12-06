@@ -1,0 +1,345 @@
+{
+  "title": "Superhelden",
+  "theme": "superhelden",
+  "description": "Von „Das soll ein Superheldenfilm sein?“ bis zum großen Fanfaren-Finale – Soundtracks mit Cape und Maske, von schwer nach leicht.",
+  "tracks": [
+    {
+      "work": "Watchmen – Die Wächter",
+      "workOriginal": "Watchmen",
+      "title": "The Times They Are a-Changin'",
+      "type": "Film",
+      "year": 2009,
+      "composer": "Bob Dylan",
+      "url": "https://www.youtube.com/watch?v=90WD_ats6eE",
+      "start": 0,
+      "hint": "Wer überwacht die Wächter?",
+      "trivia": [
+        "Der Dylan-Song von 1964 läuft über dem Vorspann: eine Montage, die eine alternative US-Geschichte mit maskierten Helden von den 1940ern bis 1985 erzählt.",
+        "Direkt davor wird der Comedian zu Nat King Coles „Unforgettable“ aus dem Fenster seines Apartments geworfen.",
+        "Vorlage ist die Graphic Novel von Alan Moore und Dave Gibbons (1986/87) – Moore ließ seinen Namen aus dem Film streichen.",
+        "Regie führte Zack Snyder, der später auch „Man of Steel“ und „Batman v Superman“ drehte."
+      ],
+      "duration": 194
+    },
+    {
+      "work": "Unbreakable – Unzerbrechlich",
+      "workOriginal": "Unbreakable",
+      "title": "Visions",
+      "type": "Film",
+      "year": 2000,
+      "composer": "James Newton Howard",
+      "url": "https://www.youtube.com/watch?v=mKtzEuI3P7Y",
+      "start": 0,
+      "hint": "Ein Wachmann überlebt als Einziger ein Zugunglück – ohne einen Kratzer.",
+      "trivia": [
+        "Ein Superheldenfilm ohne Kostüm: Bruce Willis spielt den Wachmann David Dunn, Samuel L. Jackson den Comic-Galeristen Elijah Price mit Glasknochenkrankheit.",
+        "Regisseur M. Night Shyamalan drehte den Film direkt nach „The Sixth Sense“ – wieder mit Bruce Willis und James Newton Howard.",
+        "Erst viele Jahre später wurde daraus eine Trilogie: mit „Split“ (2016) und „Glass“ (2019)."
+      ],
+      "duration": 357
+    },
+    {
+      "work": "The Batman",
+      "title": "The Batman",
+      "type": "Film",
+      "year": 2022,
+      "composer": "Michael Giacchino",
+      "url": "https://www.youtube.com/watch?v=Cwcinb2OxUo",
+      "start": 0,
+      "hint": "Ein Detektiv in seinem zweiten Jahr – und ein Serienmörder, der Rätsel hinterlässt.",
+      "trivia": [
+        "Robert Pattinson spielt Batman in Matt Reeves' düsterem Detektiv-Thriller; sein Gegenspieler ist der Riddler (Paul Dano).",
+        "Das Thema besteht im Kern aus nur vier Tönen – Michael Giacchino schrieb es schon vor Beginn der Dreharbeiten.",
+        "Im Film ist außerdem mehrfach „Something in the Way“ von Nirvana zu hören.",
+        "Giacchino taucht in dieser Liste noch einmal auf: mit „Die Unglaublichen“."
+      ],
+      "duration": 408
+    },
+    {
+      "work": "Darkman",
+      "title": "Main Titles",
+      "type": "Film",
+      "year": 1990,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=gfCsoCDnyUY",
+      "start": 0,
+      "hint": "Ein Wissenschaftler mit künstlicher Haut, die im Licht nur 99 Minuten hält.",
+      "trivia": [
+        "Sam Raimi erfand seinen eigenen Helden, nachdem er weder die Rechte an „The Shadow“ noch an Batman bekommen hatte.",
+        "Liam Neeson spielt den Forscher Peyton Westlake, der von Gangstern entstellt wird und sich mit künstlichen Gesichtern rächt.",
+        "Danny Elfman schrieb die Musik ein Jahr nach „Batman“ – und vertonte später auch Raimis „Spider-Man“."
+      ],
+      "duration": 98
+    },
+    {
+      "work": "The Crow – Die Krähe",
+      "workOriginal": "The Crow",
+      "title": "Birth of the Legend",
+      "type": "Film",
+      "year": 1994,
+      "composer": "Graeme Revell",
+      "url": "https://www.youtube.com/watch?v=iE5C6dv33ao",
+      "start": 0,
+      "hint": "Ein toter Rockmusiker kehrt zurück – begleitet von einem Vogel.",
+      "trivia": [
+        "Ein Jahr nach dem Mord an ihm und seiner Verlobten steigt Eric Draven aus dem Grab, um Rache zu nehmen.",
+        "Hauptdarsteller Brandon Lee, Sohn von Bruce Lee, starb 1993 bei den Dreharbeiten durch einen Unfall mit einer Requisitenwaffe.",
+        "Vorlage ist der Comic von James O'Barr, der darin den Unfalltod seiner Verlobten verarbeitete.",
+        "Das Soundtrack-Album mit The Cure und Nine Inch Nails erreichte Platz 1 der US-Charts."
+      ],
+      "duration": 377
+    },
+    {
+      "work": "Rocketeer",
+      "workOriginal": "The Rocketeer",
+      "title": "Main Title / Takeoff",
+      "type": "Film",
+      "year": 1991,
+      "composer": "James Horner",
+      "url": "https://www.youtube.com/watch?v=sk9ZuSfpQc0",
+      "start": 0,
+      "hint": "Los Angeles, 1938: Ein Kunstflieger findet einen Raketenrucksack.",
+      "trivia": [
+        "Stuntpilot Cliff Secord wird mit Raketenrucksack und Art-déco-Helm zum Helden – und legt sich mit Nazi-Agenten an.",
+        "Regisseur Joe Johnston drehte 20 Jahre später „Captain America: The First Avenger“ – wieder ein Retro-Held gegen Nazis.",
+        "Mit Jennifer Connelly und Timothy Dalton als schurkischem Hollywood-Star; Vorlage ist der Comic von Dave Stevens."
+      ],
+      "duration": 285
+    },
+    {
+      "work": "Daredevil",
+      "title": "Bring Me to Life",
+      "type": "Film",
+      "year": 2003,
+      "composer": "Evanescence (feat. Paul McCoy)",
+      "url": "https://www.youtube.com/watch?v=3YxaaGgTQYM",
+      "start": 0,
+      "hint": "Der Held ist tagsüber Anwalt – und blind.",
+      "trivia": [
+        "Die Debütsingle von Evanescence wurde über den „Daredevil“-Soundtrack bekannt; im Film läuft sie, als Elektra (Jennifer Garner) trainiert.",
+        "Ben Affleck spielt den blinden Anwalt Matt Murdock – Jahre später wurde er Batman.",
+        "Die Rap-Passagen von Paul McCoy (12 Stones) kamen auf Wunsch der Plattenfirma dazu.",
+        "Der Song gewann 2004 den Grammy für die beste Hard-Rock-Performance."
+      ],
+      "duration": 254
+    },
+    {
+      "work": "Blade",
+      "title": "Confusion (Pump Panel Reconstruction Mix)",
+      "type": "Film",
+      "year": 1998,
+      "composer": "New Order (Remix: The Pump Panel)",
+      "url": "https://www.youtube.com/watch?v=-9dsrmGG4_o",
+      "start": 0,
+      "hint": "In diesem Club kommt aus der Sprinkleranlage kein Wasser.",
+      "trivia": [
+        "Der Track läuft in der Eröffnungsszene: ein Vampir-Rave im Schlachthaus, bei dem Blut aus der Sprinkleranlage regnet.",
+        "Wesley Snipes spielt den Vampirjäger, der selbst halb Vampir ist – der „Daywalker“.",
+        "„Blade“ gilt als erster großer Kinoerfolg einer Marvel-Figur – zwei Jahre vor „X-Men“.",
+        "Das Original „Confusion“ von New Order stammt von 1983, der Remix von 1995."
+      ],
+      "duration": 612
+    },
+    {
+      "work": "V wie Vendetta",
+      "workOriginal": "V for Vendetta",
+      "title": "Evey Reborn",
+      "type": "Film",
+      "year": 2005,
+      "composer": "Dario Marianelli",
+      "url": "https://www.youtube.com/watch?v=nUyO4jRLkPA",
+      "start": 0,
+      "hint": "Remember, remember, the fifth of November.",
+      "trivia": [
+        "Wie „Watchmen“ nach einem Comic von Alan Moore (mit Zeichner David Lloyd) – und auch hier ließ Moore seinen Namen streichen.",
+        "Hugo Weaving spielt V den ganzen Film über hinter der Guy-Fawkes-Maske, die später zum Symbol von Anonymous und Protestbewegungen wurde.",
+        "Das Stück läuft, als Evey (Natalie Portman) nach ihrer Gefangenschaft im Regen steht; ihr Kopf wurde vor laufender Kamera rasiert.",
+        "Das Drehbuch schrieben die Wachowskis („Matrix“)."
+      ],
+      "duration": 231
+    },
+    {
+      "work": "JoJo's Bizarre Adventure: Golden Wind",
+      "workOriginal": "JoJo no Kimyō na Bōken: Ōgon no Kaze",
+      "title": "il vento d'oro (Giornos Thema)",
+      "type": "Anime",
+      "year": 2018,
+      "composer": "Yugo Kanno",
+      "url": "https://www.youtube.com/watch?v=U0TXIXTzJEY",
+      "start": 0,
+      "hint": "Italien, 2001: Ein Junge will in der Mafia ganz nach oben.",
+      "trivia": [
+        "Fünfter Teil der Manga-Reihe von Hirohiko Araki: Giorno Giovanna, Sohn des Erzschurken Dio, will in Neapel zum „Gang-Star“ aufsteigen.",
+        "Die Superkräfte heißen hier „Stands“ – Giornos Stand „Gold Experience“ ist nach einem Prince-Album benannt.",
+        "Das Stück ist als „Giorno's Theme“ bekannt; vor allem die Klavierpassage wurde zum Meme.",
+        "Die Anime-Umsetzung des Studios David Production lief 2018/19."
+      ],
+      "duration": 296
+    },
+    {
+      "work": "X-Men: Erste Entscheidung",
+      "workOriginal": "X-Men: First Class",
+      "title": "Magneto",
+      "type": "Film",
+      "year": 2011,
+      "composer": "Henry Jackman",
+      "url": "https://www.youtube.com/watch?v=9-0TM3F2gpM",
+      "start": 0,
+      "hint": "Dieses Thema gehört dem späteren Erzfeind der Helden.",
+      "trivia": [
+        "Die Vorgeschichte spielt 1962 während der Kubakrise: James McAvoy ist Charles Xavier, Michael Fassbender ist Erik Lehnsherr.",
+        "Zu Beginn jagt Erik untergetauchte Nazis – erst am Ende setzt er den Helm auf und wird zu Magneto.",
+        "Regisseur Matthew Vaughn hatte zuvor „Kick-Ass“ gedreht, ebenfalls mit Musik von Henry Jackman.",
+        "Hugh Jackman hat als Wolverine einen Gastauftritt mit genau einem Satz."
+      ],
+      "duration": 113
+    },
+    {
+      "work": "Guardians of the Galaxy Vol. 2",
+      "title": "Father and Son",
+      "type": "Film",
+      "year": 2017,
+      "composer": "Cat Stevens",
+      "url": "https://www.youtube.com/watch?v=P6zaCV4niKk",
+      "start": 0,
+      "hint": "Teil zwei – mit Waschbär und einem sehr kleinen Baum.",
+      "trivia": [
+        "Der Song von 1970 läuft am Ende des Films, bei der Trauerfeier für Yondu.",
+        "Väter sind das Thema des Films: Peter Quill trifft seinen leiblichen Vater Ego (Kurt Russell) – und merkt, wer wirklich sein Vater war.",
+        "Der Song gehört zum „Awesome Mix Vol. 2“; Peter hört ihn auf einem Zune, weil sein Walkman zerstört wurde.",
+        "Regisseur James Gunn leitet inzwischen die DC Studios und drehte „Superman“ (2025)."
+      ],
+      "duration": 221
+    },
+    {
+      "work": "Batman Forever",
+      "title": "Kiss from a Rose",
+      "type": "Film",
+      "year": 1995,
+      "composer": "Seal",
+      "url": "https://www.youtube.com/watch?v=hDd2G_V1rzc",
+      "start": 0,
+      "trivia": [
+        "Der Song erschien schon 1994 und war zunächst nur ein mäßiger Erfolg – erst durch den Abspann von „Batman Forever“ wurde er zum Welthit.",
+        "1996 gewann er drei Grammys, darunter „Record of the Year“ und „Song of the Year“.",
+        "Val Kilmers einziger Auftritt als Batman; Regie: Joel Schumacher, mit Jim Carrey als Riddler und Tommy Lee Jones als Two-Face."
+      ],
+      "duration": 226
+    },
+    {
+      "work": "My Hero Academia",
+      "workOriginal": "Boku no Hero Academia",
+      "title": "You Say Run",
+      "type": "Anime",
+      "year": 2016,
+      "composer": "Yuki Hayashi",
+      "url": "https://www.youtube.com/watch?v=QwACoXnNcwg",
+      "start": 0,
+      "trivia": [
+        "In dieser Welt haben die meisten Menschen Superkräfte („Macken“) – nur Izuku Midoriya kommt ohne zur Welt und will trotzdem Held werden.",
+        "Das Stück erklingt immer dann, wenn sich ein Kampf heldenhaft wendet – Fans nennen es die Hymne der Serie.",
+        "Vorlage ist der Manga von Kōhei Horikoshi; Komponist Yuki Hayashi schrieb auch die Musik zu „Haikyu!!“."
+      ],
+      "duration": 228
+    },
+    {
+      "work": "Die Unglaublichen – The Incredibles",
+      "workOriginal": "The Incredibles",
+      "title": "The Incredits",
+      "type": "Animationsfilm",
+      "year": 2004,
+      "composer": "Michael Giacchino",
+      "url": "https://www.youtube.com/watch?v=voLQroAnoLI",
+      "start": 0,
+      "hint": "Klingt nach Geheimagent – ist aber eine Familie.",
+      "trivia": [
+        "Die Musik ist eine Verbeugung vor den Bond-Soundtracks der 60er; ursprünglich war Bond-Komponist John Barry im Gespräch.",
+        "Für Michael Giacchino war es der erste große Kinofilm – zuvor hatte er vor allem Spiele und die Serie „Alias“ vertont.",
+        "Regie: Brad Bird, der auch die Kostümdesignerin Edna Mode spricht („Keine Capes!“).",
+        "Oscar als bester Animationsfilm."
+      ],
+      "duration": 441
+    },
+    {
+      "work": "Batman: Arkham City",
+      "title": "Arkham City Main Theme",
+      "type": "Spiel",
+      "year": 2011,
+      "composer": "Nick Arundel & Ron Fish",
+      "url": "https://www.youtube.com/watch?v=TKroT98Ep0Y",
+      "start": 0,
+      "trivia": [
+        "Fortsetzung von „Batman: Arkham Asylum“ (2009) des britischen Studios Rocksteady: Ein ganzer Stadtteil Gothams wird zum Gefängnis.",
+        "Batman und Joker werden von Kevin Conroy und Mark Hamill gesprochen – wie schon in der Zeichentrickserie der 90er.",
+        "Die Arkham-Reihe gilt als Beweis, dass Superhelden-Spiele richtig gut sein können."
+      ],
+      "duration": 168
+    },
+    {
+      "work": "Batman v Superman: Dawn of Justice",
+      "title": "Is She with You? (Wonder Woman Theme)",
+      "type": "Film",
+      "year": 2016,
+      "composer": "Hans Zimmer & Junkie XL",
+      "url": "https://www.youtube.com/watch?v=mCHGhNteXmU",
+      "start": 0,
+      "hint": "Das Thema gehört keinem der beiden Titelhelden.",
+      "trivia": [
+        "Das ist das Thema von Wonder Woman (Gal Gadot), die hier ihren ersten Kinoauftritt hat – der Titel ist Supermans verdutzte Frage an Batman.",
+        "Das markante Riff spielt die Cellistin Tina Guo auf einem elektrischen Cello.",
+        "Das Thema wurde in „Wonder Woman“ (2017) wieder aufgegriffen."
+      ],
+      "duration": 90
+    },
+    {
+      "work": "Spider-Man",
+      "title": "Main Title",
+      "type": "Film",
+      "year": 2002,
+      "composer": "Danny Elfman",
+      "url": "https://www.youtube.com/watch?v=Xke6p-LJSlY",
+      "start": 0,
+      "trivia": [
+        "Sam Raimis Film mit Tobey Maguire spielte als erster Film überhaupt an seinem US-Startwochenende mehr als 100 Millionen Dollar ein.",
+        "Danny Elfman hatte 1989 schon Tim Burtons „Batman“ vertont.",
+        "Berühmteste Szene: der Kuss kopfüber im Regen."
+      ],
+      "duration": 214
+    },
+    {
+      "work": "Superman",
+      "workOriginal": "Superman: The Movie",
+      "title": "Main Title March",
+      "type": "Film",
+      "year": 1978,
+      "composer": "John Williams",
+      "url": "https://www.youtube.com/watch?v=gPgIoEjeljU",
+      "start": 0,
+      "trivia": [
+        "Der Film von Richard Donner mit Christopher Reeve warb mit dem Satz „You'll believe a man can fly“.",
+        "John Williams schrieb das Thema ein Jahr nach „Star Wars“ – man kann auf die Fanfare förmlich „Su-per-man“ mitsingen.",
+        "Das Thema taucht bis heute auf: in „Superman Returns“ (2006) und als Zitat auch im „Superman“-Film von 2025.",
+        "Marlon Brando bekam für seinen kurzen Auftritt als Jor-El eine Millionengage."
+      ],
+      "duration": 255
+    },
+    {
+      "work": "Marvel's The Avengers",
+      "workOriginal": "The Avengers",
+      "title": "The Avengers",
+      "type": "Film",
+      "year": 2012,
+      "composer": "Alan Silvestri",
+      "url": "https://www.youtube.com/watch?v=XNCQZ0wxphY",
+      "start": 0,
+      "trivia": [
+        "Der erste Film, der an seinem US-Startwochenende mehr als 200 Millionen Dollar einspielte.",
+        "Alan Silvestri hatte zuvor schon „Captain America: The First Avenger“ vertont und kehrte für „Infinity War“ und „Endgame“ zurück.",
+        "Regie führte Joss Whedon; die Szene nach dem Abspann zeigt die erschöpften Helden beim Schawarma-Essen."
+      ],
+      "duration": 127
+    }
+  ],
+  "created": "2026-12-06",
+  "id": "2026-12-06-superhelden"
+}

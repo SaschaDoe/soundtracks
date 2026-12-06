@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-29T15:50:43.563Z",
+  "updated": "2026-12-06T16:41:51.793Z",
   "lists": [
+    {
+      "id": "2026-12-06-superhelden",
+      "title": "Superhelden",
+      "description": "Von „Das soll ein Superheldenfilm sein?“ bis zum großen Fanfaren-Finale – Soundtracks mit Cape und Maske, von schwer nach leicht.",
+      "created": "2026-12-06",
+      "count": 20
+    },
     {
       "id": "2026-11-29-weihnachten",
       "title": "Weihnachtsfilme",
