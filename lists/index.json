@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T16:41:51.793Z",
+  "updated": "2026-12-12T15:52:47.555Z",
   "lists": [
+    {
+      "id": "2026-12-12-zeitreise",
+      "title": "Zeitreise",
+      "description": "Von Mikrowellen-Zeitmaschinen bis zum DeLorean – Soundtracks über Zeitreisen und Zeitschleifen, von schwer nach leicht.",
+      "created": "2026-12-12",
+      "count": 10
+    },
     {
       "id": "2026-12-06-superhelden",
       "title": "Superhelden",

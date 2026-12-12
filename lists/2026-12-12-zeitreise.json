@@ -1,0 +1,172 @@
+{
+  "title": "Zeitreise",
+  "theme": "zeitreise",
+  "description": "Von Mikrowellen-Zeitmaschinen bis zum DeLorean – Soundtracks über Zeitreisen und Zeitschleifen, von schwer nach leicht.",
+  "tracks": [
+    {
+      "work": "Steins;Gate",
+      "title": "Gate of Steiner",
+      "type": "Anime-Serie",
+      "year": 2011,
+      "composer": "Takeshi Abo",
+      "url": "https://www.youtube.com/watch?v=2Q9MqL83FeE",
+      "start": 0,
+      "hint": "Ein selbsternannter verrückter Wissenschaftler schickt mit einer umgebauten Mikrowelle Nachrichten in die Vergangenheit.",
+      "trivia": [
+        "Die Zeitmaschine ist eine Mikrowelle, verbunden mit einem Handy – im Labor heißt sie „Phone Microwave (Name noch nicht final)“.",
+        "Die Geschichte spielt im Tokioter Elektronikviertel Akihabara und greift die echte Internet-Legende um den angeblichen Zeitreisenden John Titor auf.",
+        "Vorlage ist eine Visual Novel von 2009; Takeshi Abo komponierte die Musik für Spiel und Anime."
+      ],
+      "duration": 228
+    },
+    {
+      "work": "Chrono Trigger",
+      "title": "Chrono Trigger (Hauptthema, Orchesterfassung)",
+      "type": "Spiel",
+      "year": 1995,
+      "composer": "Yasunori Mitsuda",
+      "url": "https://www.youtube.com/watch?v=2UhZevORBZk",
+      "start": 0,
+      "hint": "Ein Rollenspiel-Klassiker fürs Super Nintendo, in dem man zwischen Steinzeit, Mittelalter und Endzeit hin- und herspringt.",
+      "trivia": [
+        "Hinter dem Spiel stand ein „Dream Team“: Hironobu Sakaguchi (Final Fantasy), Yuji Horii (Dragon Quest) und Akira Toriyama (Dragon Ball) als Charakterdesigner.",
+        "Mitsuda arbeitete so verbissen, dass er Magengeschwüre bekam – Nobuo Uematsu (Final Fantasy) sprang ein und komponierte einige Stücke fertig.",
+        "Diese Fassung stammt aus der offiziellen „CHRONO Orchestral Arrangement Box“ von Square Enix; das Original klingt nach 16-Bit-Synthesizer."
+      ],
+      "duration": 201
+    },
+    {
+      "work": "Doctor Who",
+      "title": "Doctor Who Theme",
+      "type": "Serie",
+      "year": 1963,
+      "composer": "Ron Grainer / Delia Derbyshire",
+      "url": "https://www.youtube.com/watch?v=1Z4uhed3UZE",
+      "start": 0,
+      "hint": "Ein Außerirdischer reist in einer blauen britischen Polizei-Notrufzelle durch Raum und Zeit.",
+      "trivia": [
+        "Eine der ersten komplett elektronischen TV-Titelmelodien – Delia Derbyshire baute sie im BBC Radiophonic Workshop aus Tonbandschleifen und Oszillatoren, ganz ohne Synthesizer.",
+        "Komponist Ron Grainer soll beim ersten Hören gefragt haben: „Hab ich das geschrieben?“ – Derbyshire wurde damals trotzdem nicht im Abspann genannt.",
+        "Doctor Who gilt als die am längsten laufende Science-Fiction-Serie der Welt."
+      ],
+      "duration": 46
+    },
+    {
+      "work": "Tenet",
+      "title": "Rainy Night in Tallinn",
+      "type": "Film",
+      "year": 2020,
+      "composer": "Ludwig Göransson",
+      "url": "https://www.youtube.com/watch?v=8N768T-5Ujs",
+      "start": 0,
+      "hint": "Christopher Nolan lässt Kugeln, Autos und ganze Schlachten rückwärts laufen.",
+      "trivia": [
+        "Der erste Nolan-Film seit Jahren ohne Hans Zimmer – der war mit „Dune“ beschäftigt.",
+        "Der Titel „Tenet“ ist ein Palindrom: vorwärts wie rückwärts gelesen gleich – passend zur Zeit-Umkehr im Film.",
+        "Ludwig Göransson gewann später für Nolans „Oppenheimer“ den Oscar für die beste Filmmusik."
+      ],
+      "duration": 481
+    },
+    {
+      "work": "Dark",
+      "title": "Goodbye",
+      "type": "Serie",
+      "year": 2017,
+      "composer": "Apparat feat. Soap&Skin",
+      "url": "https://www.youtube.com/watch?v=TJ4INx5lfe4",
+      "start": 0,
+      "hint": "In der Kleinstadt Winden verschwinden Kinder – und die Höhle neben dem Atomkraftwerk führt 33 Jahre in die Vergangenheit.",
+      "trivia": [
+        "Dark war die erste deutsche Netflix-Eigenproduktion.",
+        "Der Song erschien schon 2011 auf Apparats Album „The Devil's Walk“; Soap&Skin ist die österreichische Musikerin Anja Plaschg.",
+        "Die eigentliche Filmmusik der Serie stammt vom Australier Ben Frost."
+      ],
+      "duration": 257
+    },
+    {
+      "work": "The Legend of Zelda: Ocarina of Time",
+      "title": "Song of Time (Orchesterfassung)",
+      "type": "Spiel",
+      "year": 1998,
+      "composer": "Koji Kondo",
+      "url": "https://www.youtube.com/watch?v=-Vqo0pjNVCw",
+      "start": 0,
+      "hint": "Ein junger Held in Grün öffnet mit einer Okarina das Tor der Zeit und wacht sieben Jahre später als Erwachsener auf.",
+      "trivia": [
+        "Im Spiel ist die Hymne der Zeit nur ein paar Töne lang – Link spielt sie auf der Okarina, um das Tor der Zeit zu öffnen. Diese Orchesterfassung ist eine Fan-Bearbeitung.",
+        "Im Nachfolger Majora's Mask setzt dasselbe Lied den Drei-Tage-Zyklus zurück, bevor der Mond auf die Erde stürzt.",
+        "Ocarina of Time hat bei Metacritic 99 von 100 Punkten – bis heute einer der höchsten Werte überhaupt."
+      ],
+      "duration": 103
+    },
+    {
+      "work": "Und täglich grüßt das Murmeltier",
+      "workOriginal": "Groundhog Day",
+      "title": "I Got You Babe",
+      "type": "Film",
+      "year": 1993,
+      "composer": "Sonny & Cher",
+      "url": "https://www.youtube.com/watch?v=HKGjCPBSG38",
+      "start": 0,
+      "hint": "Jeden Morgen um 6 Uhr springt der Radiowecker an – und es ist wieder der 2. Februar.",
+      "trivia": [
+        "Der Hit von 1965 weckt Bill Murray als Wetteransager Phil Connors jeden Morgen aufs Neue.",
+        "Regisseur Harold Ramis schätzte die Zeit in der Schleife einmal auf rund 10 Jahre, später sogar auf 30 bis 40 Jahre.",
+        "Der Film spielt in Punxsutawney, Pennsylvania – gedreht wurde aber in Woodstock, Illinois."
+      ],
+      "duration": 192
+    },
+    {
+      "work": "Interstellar",
+      "title": "Cornfield Chase",
+      "type": "Film",
+      "year": 2014,
+      "composer": "Hans Zimmer",
+      "url": "https://www.youtube.com/watch?v=JuSsvM8B4Jc",
+      "start": 0,
+      "hint": "Auf einem Wasserplaneten entspricht eine Stunde sieben Jahren auf der Erde.",
+      "trivia": [
+        "Die Orgel wurde in der Temple Church in London aufgenommen.",
+        "Nolan gab Zimmer anfangs nur einen einseitigen Brief über einen Vater und sein Kind – ohne zu verraten, dass es um Weltraum geht.",
+        "Durch die Zeitdilatation altert Coopers Tochter Murph auf der Erde schneller als er selbst."
+      ],
+      "duration": 127
+    },
+    {
+      "work": "Terminator 2 – Tag der Abrechnung",
+      "workOriginal": "Terminator 2: Judgment Day",
+      "title": "Main Title",
+      "type": "Film",
+      "year": 1991,
+      "composer": "Brad Fiedel",
+      "url": "https://www.youtube.com/watch?v=CnQm2_cAZvo",
+      "start": 0,
+      "hint": "Aus dem Jahr 2029 werden zwei Maschinen zurückgeschickt – eine davon soll diesmal beschützen.",
+      "trivia": [
+        "Fiedel spielte die Musik weitgehend allein auf Synthesizern ein – die metallischen Schläge sollen nach Maschine klingen.",
+        "T2 galt bei seinem Erscheinen als teuerster Film, der bis dahin gedreht worden war.",
+        "Der T-1000 aus Flüssigmetall war ein Meilenstein der Computeranimation."
+      ],
+      "duration": 117
+    },
+    {
+      "work": "Zurück in die Zukunft",
+      "workOriginal": "Back to the Future",
+      "title": "Back to the Future (Main Theme)",
+      "type": "Film",
+      "year": 1985,
+      "composer": "Alan Silvestri",
+      "url": "https://www.youtube.com/watch?v=cgBvhmxun5M",
+      "start": 0,
+      "hint": "88 Meilen pro Stunde, 1,21 Gigawatt.",
+      "trivia": [
+        "Ursprünglich spielte Eric Stoltz den Marty – nach rund sechs Wochen Dreh wurde er durch Michael J. Fox ersetzt.",
+        "Der DeLorean muss 88 Meilen pro Stunde (rund 142 km/h) erreichen, der Fluxkompensator braucht 1,21 Gigawatt.",
+        "Silvestri und Regisseur Robert Zemeckis arbeiten seit Jahrzehnten zusammen, u. a. bei „Forrest Gump“; Silvestri schrieb auch die Musik zu „Avengers: Endgame“, wo der Film sogar zitiert wird."
+      ],
+      "duration": 211
+    }
+  ],
+  "created": "2026-12-12",
+  "id": "2026-12-12-zeitreise"
+}
