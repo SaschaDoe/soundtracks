@@ -19,6 +19,7 @@ const store = {
 const settings = {
   quiz: store.get('quiz', false),
   autoNext: store.get('autoNext', true),
+  autoPlay: store.get('autoPlay', true),
 };
 
 async function fetchJSON(path) {
@@ -75,9 +76,13 @@ const YT_STATE = { UNSTARTED: -1, ENDED: 0, PLAYING: 1, PAUSED: 2, BUFFERING: 3,
  * Ablauf: prepare() spielt das Video STUMM an. Werbung läuft also lautlos durch.
  * Sobald der eigentliche Inhalt läuft (Zeit bewegt sich, richtige Video-ID/Länge),
  * wird pausiert, an den Startpunkt gespult und auf "Start" gewartet.
+ *
+ * Optional "mix" im Track: ein zweites Video, in das ab Sekunde mix.at (Zeit im ersten Video)
+ * über mix.fade Sekunden übergeblendet wird. Das zweite Video ist ein eigener TrackPlayer (this.mix),
+ * der genauso stumm vorgeladen wird; mixPhase: 0 = nur erstes Video, 1 = Überblendung, 2 = nur zweites.
  */
 class TrackPlayer {
-  constructor(track, mount, onChange) {
+  constructor(track, mount, onChange, mixMount) {
     this.track = track;
     this.mount = mount;
     this.onChange = onChange;
@@ -93,6 +98,16 @@ class TrackPlayer {
     this.adMuted = false;
     this.prepSince = 0;
     this.ourPause = false;
+    this.mainReady = false;
+    this.mix = null;
+    this.mixPhase = 0;
+    this.mixVol = 0;
+    const m = track.mix;
+    if (m && mixMount && videoIdFrom(m.url)) {
+      this.mixAt = Number(m.at) || this.start + 30;
+      this.mixFade = Math.max(1, Number(m.fade) || 8);
+      this.mix = new TrackPlayer({ url: m.url, start: m.start, end: m.end, duration: m.duration }, mixMount, () => this.onMixChange());
+    }
   }
 
   set(status, note = '') {
@@ -102,6 +117,8 @@ class TrackPlayer {
   }
 
   async prepare() {
+    if (this.mix && this.mixPhase === 0 && this.mix.status !== 'ready') this.mix.prepare();
+    this.mainReady = false;
     if (this.player) {
       // erneutes Tippen = Nutzergeste -> nochmal stumm anstoßen (hilft, wenn Autoplay blockiert war)
       try { this.player.mute(); this.player.playVideo(); } catch { /* noch nicht bereit */ }
@@ -180,13 +197,15 @@ class TrackPlayer {
     const adRunning = st === YT_STATE.UNSTARTED && moved;
 
     if (this.status === 'ad') {
+      if (this.mainReady) { this.checkMixReady(); this.lastT = t; return; } // wartet nur noch aufs zweite Video
       const waited = Date.now() - this.prepSince;
       const contentRunning = st === YT_STATE.PLAYING && t >= this.start + 0.5 && moved;
       if (contentRunning && (this.isContent() || waited > 90000)) {
         this.ourPause = true;
         p.pauseVideo();
         p.seekTo(this.start, true);
-        this.set('ready');
+        this.mainReady = true;
+        this.checkMixReady();
       } else if (adRunning) {
         this.stuckMs = 0;
         const note = `Werbung läuft gerade (${fmtTime(t)}).`;
@@ -197,6 +216,9 @@ class TrackPlayer {
         if (this.stuckMs > 6000 && this.note !== hint) this.set('ad', hint);
       }
     } else if (this.status === 'playing' || this.status === 'midad') {
+      if (this.mixPhase === 2) { this.lastT = t; return; } // ab hier überwacht sich das zweite Video selbst
+      if (this.mix) this.tickMix(t);
+      if (this.mixPhase === 2) { this.lastT = t; return; }
       if (this.end && t >= this.end) {
         this.ourPause = true;
         p.pauseVideo();
@@ -230,6 +252,8 @@ class TrackPlayer {
   onState(s) {
     // Nur synchronisieren, wenn der Nutzer direkt im YouTube-Player klickt
     if (this.ourPause && s === YT_STATE.PAUSED) { this.ourPause = false; return; }
+    if (this.mixPhase === 1 && s === YT_STATE.ENDED) return this.finishMix();
+    if (this.mixPhase === 2) return;
     if (this.status === 'playing' && s === YT_STATE.PAUSED) this.set('paused');
     else if (this.status === 'playing' && s === YT_STATE.ENDED) this.set('ended');
     else if ((this.status === 'paused' || this.status === 'ended' || this.status === 'ready') && s === YT_STATE.PLAYING) {
@@ -238,30 +262,109 @@ class TrackPlayer {
     }
   }
 
+  /* ----- Überblendung ins zweite Video ----- */
+
+  /** Erstes Video steht bereit – 'ready' gibt es erst, wenn auch das zweite so weit ist. */
+  checkMixReady() {
+    const m = this.mix;
+    if (!m || m.status === 'ready') return this.set('ready');
+    if (m.status === 'error') {
+      m.destroy();
+      this.mix = null;
+      return this.set('ready', 'Der Übergang entfällt – das zweite Video lässt sich nicht laden.');
+    }
+    const note = 'Das zweite Stück für den Übergang lädt noch.';
+    if (this.note !== note) this.set('ad', note);
+  }
+
+  /** Lautstärken hängen an der Laufzeit des ersten Videos – Pause hält damit auch die Überblendung an. */
+  tickMix(t) {
+    const m = this.mix;
+    if (this.mixPhase === 0) {
+      if (t < this.mixAt || m.status !== 'ready' || this.adMuted) return;
+      this.mixPhase = 1;
+      this.mixFrom = Math.max(this.mixAt, t);
+      this.mixVol = 0;
+      m.play(0);
+      this.onChange(this);
+    }
+    const f = Math.min(1, Math.max(0, (t - this.mixFrom) / this.mixFade));
+    this.mixVol = Math.round(100 * Math.sin(f * Math.PI / 2));
+    try {
+      this.player.setVolume(Math.round(100 * Math.cos(f * Math.PI / 2)));
+      m.player.setVolume(this.mixVol);
+    } catch { /* ignore */ }
+    if (f >= 1) this.finishMix();
+  }
+
+  finishMix() {
+    this.mixPhase = 2;
+    this.mixVol = 100;
+    try {
+      this.mix.player.setVolume(100);
+      if (this.player.getPlayerState() === YT_STATE.PLAYING) { this.ourPause = true; this.player.pauseVideo(); }
+    } catch { /* ignore */ }
+    this.onChange(this);
+  }
+
+  /** Status des zweiten Videos nach oben durchreichen, sobald nur noch dieses läuft. */
+  onMixChange() {
+    const m = this.mix;
+    if (!m || this.mixPhase !== 2) return;
+    if (m.status === 'ended' || m.status === 'midad') { if (this.status !== m.status) this.set(m.status); }
+    else if (m.status === 'paused' && this.status !== 'paused') this.set('paused', m.note);
+    else if (m.status === 'playing' && this.status !== 'playing') this.set('playing');
+  }
+
+  /** Stumm zurück an den Startpunkt; tick() pausiert dort wieder und meldet 'ready'. */
+  recue() {
+    if (!this.player) return;
+    try { this.player.mute(); this.player.seekTo(this.start, true); this.player.playVideo(); } catch { /* ignore */ }
+    this.prepSince = Date.now();
+    this.stuckMs = 0;
+    this.lastT = -1;
+    this.mainReady = false; // sonst meldet tick() sofort wieder 'ready', obwohl das Video noch läuft
+    this.set('ad');
+  }
+
+  /** Alles zurück auf Anfang (erstes Video am Startpunkt, zweites wieder in Wartestellung). */
+  rewind() {
+    if (this.mix && this.mixPhase > 0) {
+      this.mixPhase = 0;
+      this.mixVol = 0;
+      this.mix.recue();
+    }
+    this.player.seekTo(this.start, true);
+  }
+
   /** Muss direkt aus einem Klick aufgerufen werden (Ton freischalten auf Mobilgeräten). */
-  play() {
+  play(volume = 100) {
     const p = this.player;
     if (!p || typeof p.playVideo !== 'function') return;
+    if (this.status === 'ended') this.rewind();
+    if (this.mixPhase === 2) { this.mix.play(); return this.set('playing'); }
     this.adMuted = false;
     this.stallMs = 0;
     p.unMute();
-    p.setVolume(100);
-    if (this.status === 'ended') p.seekTo(this.start, true);
+    if (this.mixPhase === 0) p.setVolume(volume); // während der Überblendung regelt tickMix() die Lautstärke
     p.playVideo();
+    if (this.mixPhase === 1) this.mix.play(this.mixVol);
     try { this.lastT = p.getCurrentTime(); } catch { this.lastT = -1; }
     this.set('playing');
   }
 
   pause() {
     if (!this.player) return;
-    this.ourPause = true;
-    this.player.pauseVideo();
+    if (this.mixPhase > 0) this.mix.pause();
+    if (this.mixPhase < 2) { this.ourPause = true; this.player.pauseVideo(); }
     this.set('paused');
   }
 
   restart() {
     if (!this.player) return;
-    this.player.seekTo(this.start, true);
+    const mixed = this.mixPhase > 0;
+    this.rewind();
+    if (mixed) this.status = 'paused'; // erstes Video war schon leise/pausiert -> wie ein frischer Start
     if (this.status !== 'playing') this.play();
   }
 
@@ -270,6 +373,9 @@ class TrackPlayer {
     try { this.player && this.player.destroy(); } catch { /* ignore */ }
     this.player = null;
     this.mount.replaceChildren();
+    if (this.mix) this.mix.destroy();
+    this.mixPhase = 0;
+    this.mainReady = false;
     this.status = 'idle';
   }
 }
@@ -326,7 +432,7 @@ async function renderHome() {
 }
 
 /* ---------- Ansicht: eine Liste ---------- */
-let view = null; // { list, players[], revealed:Set, showVideo:Set, nowIndex }
+let view = null; // { list, players[], revealed:Set, showVideo:Set, nowIndex, autoWait }
 
 function destroyView() {
   if (view) view.players.forEach((p) => p && p.destroy());
@@ -344,7 +450,7 @@ async function renderList(id) {
     return;
   }
   const tracks = list.tracks || [];
-  view = { list, players: [], revealed: new Set(), showVideo: new Set(), nowIndex: -1 };
+  view = { list, players: [], revealed: new Set(), showVideo: new Set(), nowIndex: -1, autoWait: -1 };
   document.title = `${list.title} – Soundtrack-Quiz`;
 
   app.innerHTML = `
@@ -355,6 +461,7 @@ async function renderList(id) {
       <div class="meta"><span>📅 ${esc(fmtDate(list.created))}</span><span>🎵 ${tracks.length} Tracks</span></div>
     </div>
     <div class="toolbar">
+      <label title="Du drückst nur bei Track 1 auf Start – danach startet jeder weitere Track von selbst, sobald der vorige zu Ende ist."><input type="checkbox" id="autoPlay" ${settings.autoPlay ? 'checked' : ''}> Automatik: nächster Track startet von selbst</label>
       <label><input type="checkbox" id="autoNext" ${settings.autoNext ? 'checked' : ''}> Nächsten Track automatisch stumm vorladen</label>
       <button class="btn btn-ghost" type="button" data-act="prep-first" style="min-height:38px">Track 1 vorbereiten</button>
     </div>
@@ -368,6 +475,7 @@ async function renderList(id) {
           <div class="player-wrap" hidden>
             <div class="player-box">
               <div class="mount"></div>
+              ${t.mix ? '<div class="mount mount-mix"></div>' : ''}
               <div class="player-cover"></div>
             </div>
           </div>
@@ -379,14 +487,19 @@ async function renderList(id) {
 
   tracks.forEach((t, i) => {
     const card = document.getElementById(`track-${i}`);
-    view.players[i] = new TrackPlayer(t, card.querySelector('.mount'), () => onPlayerChange(i));
+    view.players[i] = new TrackPlayer(t, card.querySelector('.mount'), () => onPlayerChange(i), card.querySelector('.mount-mix'));
     updateCard(i);
   });
+
+  document.getElementById('autoPlay').addEventListener('change', (e) => setAutoPlay(e.target.checked));
 
   document.getElementById('autoNext').addEventListener('change', (e) => {
     settings.autoNext = e.target.checked;
     store.set('autoNext', settings.autoNext);
   });
+
+  // Automatik: Track 1 gleich stumm vorladen, dann fehlt nur noch der Klick auf Start
+  if (settings.autoPlay && view.players[0]) view.players[0].prepare();
 }
 
 const STATUS_TEXT = {
@@ -408,13 +521,16 @@ function trackInfoHTML(t, i, hidden) {
     return `
       <div class="track-work">Track ${i + 1}</div>
       <div class="track-title hidden-answer">Lösung verborgen</div>
-      <div class="track-meta">${t.type ? `<span class="pill">${esc(t.type)}</span>` : ''}${range}</div>`;
+      <div class="track-meta">${t.type ? `<span class="pill">${esc(t.type)}</span>` : ''}${t.mix ? '<span class="pill">🔀 Mix aus 2 Stücken</span>' : ''}${range}</div>`;
   }
+  const mix = t.mix
+    ? `<div class="track-title track-mix">↪ ab ${fmtTime(t.mix.at)} Übergang zu „${esc(t.mix.title || 'zweites Stück')}“${t.mix.artist ? ` – ${esc(t.mix.artist)}` : ''}</div>` : '';
   const work = t.work || t.title || 'Unbekannt';
   const orig = t.workOriginal && t.workOriginal !== work ? ` <span class="pill">${esc(t.workOriginal)}</span>` : '';
   return `
     <div class="track-work">${esc(work)}${orig}</div>
     ${t.title && t.title !== work ? `<div class="track-title">„${esc(t.title)}“</div>` : ''}
+    ${mix}
     <div class="track-meta">
       ${t.type ? `<span class="pill">${esc(t.type)}</span>` : ''}
       ${t.composer ? `<span>🎼 ${esc(t.composer)}</span>` : ''}
@@ -468,6 +584,7 @@ function updateCard(i) {
 
   card.classList.toggle('is-playing', p.status === 'playing' || p.status === 'midad');
   card.classList.toggle('is-ready', p.status === 'ready');
+  card.classList.toggle('mix-on', p.mixPhase > 0);
   card.querySelector('.track-info').innerHTML = trackInfoHTML(t, i, hidden);
 
   const wrap = card.querySelector('.player-wrap');
@@ -500,10 +617,44 @@ function onPlayerChange(i) {
   if (!view) return;
   updateCard(i);
   if (i === view.nowIndex) updateNowPlaying();
+  const p = view.players[i];
+  if (settings.autoPlay && i === view.nowIndex && p.status === 'ended') queueNext(i + 1);
+  else if (i === view.autoWait && p.status !== 'ad' && p.status !== 'loading') queueNext(i);
+  // der vorgeladene nächste Track ist kaputt -> stattdessen den übernächsten vorladen
+  const after = view.players[i + 1];
+  if (p.status === 'error' && i === view.nowIndex + 1 && view.nowIndex >= 0
+    && (settings.autoNext || settings.autoPlay) && after && after.status === 'idle') after.prepare();
+}
+
+/** Automatik: Track j starten, sobald er bereit ist; Tracks mit Fehler werden übersprungen. */
+function queueNext(j) {
+  while (view.players[j] && view.players[j].status === 'error') j++;
+  const p = view.players[j];
+  view.autoWait = -1;
+  if (p && p.status !== 'idle' && p.status !== 'ad' && p.status !== 'loading') return startTrack(j);
+  if (p) {
+    view.autoWait = j;
+    if (p.status === 'idle') p.prepare();
+  }
+  updateNowPlaying();
+}
+
+function setAutoPlay(on) {
+  settings.autoPlay = on;
+  store.set('autoPlay', on);
+  const box = document.getElementById('autoPlay');
+  if (box) box.checked = on;
+  if (view) {
+    if (!on) view.autoWait = -1;
+    // nachträglich eingeschaltet, während der aktuelle Track schon zu Ende ist -> gleich weiter
+    else if (view.nowIndex >= 0 && view.players[view.nowIndex].status === 'ended') return queueNext(view.nowIndex + 1);
+  }
+  updateNowPlaying();
 }
 
 function startTrack(i) {
   const p = view.players[i];
+  view.autoWait = -1;
   // alle anderen laufenden Tracks pausieren
   view.players.forEach((o, j) => { if (j !== i && (o.status === 'playing' || o.status === 'midad')) o.pause(); });
   p.play();
@@ -516,7 +667,7 @@ function startTrack(i) {
   });
   // nächsten Track schon mal stumm vorladen
   const next = view.players[i + 1];
-  if (settings.autoNext && next && next.status === 'idle') next.prepare();
+  if ((settings.autoNext || settings.autoPlay) && next && next.status === 'idle') next.prepare();
 }
 
 app.addEventListener('click', (e) => {
@@ -560,9 +711,12 @@ const np = {
   status: document.getElementById('npStatus'),
   toggle: document.getElementById('npToggle'),
   jump: document.getElementById('npJump'),
+  auto: document.getElementById('npAuto'),
 };
 
 function updateNowPlaying() {
+  np.auto.setAttribute('aria-pressed', String(settings.autoPlay));
+  np.auto.title = settings.autoPlay ? 'Automatik ist an – tippen zum Ausschalten' : 'Automatik ist aus – tippen zum Einschalten';
   if (!view || view.nowIndex < 0) { np.bar.hidden = true; return; }
   const i = view.nowIndex;
   const p = view.players[i];
@@ -571,7 +725,9 @@ function updateNowPlaying() {
   np.bar.hidden = false;
   np.num.textContent = i + 1;
   np.title.textContent = hidden ? `Track ${i + 1}` : (p.track.work || p.track.title || `Track ${i + 1}`);
-  np.status.textContent = STATUS_TEXT[p.status];
+  np.status.textContent = view.autoWait >= 0
+    ? `Track ${view.autoWait + 1} lädt noch – startet gleich von selbst`
+    : STATUS_TEXT[p.status];
   const playing = p.status === 'playing' || p.status === 'midad';
   np.toggle.textContent = playing ? '❚❚' : '▶';
   np.toggle.setAttribute('aria-label', playing ? 'Pause' : 'Abspielen');
@@ -582,6 +738,7 @@ np.toggle.addEventListener('click', () => {
   const p = view.players[view.nowIndex];
   if (p.status === 'playing' || p.status === 'midad') p.pause(); else startTrack(view.nowIndex);
 });
+np.auto.addEventListener('click', () => setAutoPlay(!settings.autoPlay));
 np.jump.addEventListener('click', () => {
   if (view && view.nowIndex >= 0) document.getElementById(`track-${view.nowIndex}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
 });

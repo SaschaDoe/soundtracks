@@ -56,12 +56,28 @@ liefern dort 404. Lokal testen: `netlify dev --offline --dir .` (Port 8888).
 ```
 `id`, `created` und `duration` setzt das Skript. `duration` hilft der App, Werbung vom echten Video zu unterscheiden.
 
+**Mix aus zwei Stücken (optional):** Ein Track kann in ein zweites Video überblenden:
+```json
+"start": 60,
+"mix": { "url": "https://www.youtube.com/watch?v=YYYYYYYYYYY", "title": "Zweites Stück", "artist": "Künstler",
+         "start": 20, "at": 100, "fade": 10 }
+```
+`at` = Sekunde im **ersten** Video, ab der übergeblendet wird; `fade` = Dauer der Überblendung in Sekunden;
+`mix.start` (und optional `mix.end`) = Ausschnitt des zweiten Videos. `check` prüft auch das zweite Video und setzt `mix.duration`.
+
 ## Wie der Player Werbung behandelt (app.js, `TrackPlayer`)
 
 „Vorbereiten“ startet das eingebettete Video **stumm**. Läuft die Zeit des echten Videos (richtige Video-ID,
 Länge ≈ `duration`), wird pausiert, an `start` gespult und auf „Start“ gewartet (Start schaltet Ton an – muss ein
 Klick sein, sonst blockiert Mobile-Safari den Ton). Zwischenwerbung während des Abspielens wird über „Zeit steht trotz
 PLAYING“ erkannt und stumm geschaltet. Beim Start eines Tracks wird der nächste automatisch stumm vorgeladen.
+
+**Automatik** (Häkchen in der Liste und „⏭ Auto“ in der „Jetzt läuft“-Leiste, Standard: an): Track 1 wird beim Öffnen der
+Liste stumm vorgeladen; nach dem Klick auf „Start“ startet jeder weitere Track von selbst, sobald der vorige zu Ende ist
+(`queueNext` in app.js). Tracks mit Fehler werden übersprungen. Pause stoppt nur den Track, nicht die Automatik.
+
+**Mix:** Das zweite Video ist ein eigener `TrackPlayer` (`this.mix`), der genauso stumm vorgeladen wird; `mixPhase`
+0/1/2 = erstes Video / Überblendung / zweites Video. Die Lautstärken hängen an der Laufzeit des ersten Videos (`tickMix`).
 
 Hinweis: Manche Label-Videos (Universal/Warner) verweigern das Einbetten auf `localhost` / `127.0.0.1`
 (Fehler 150), funktionieren aber auf github.io. Zum Testen also die Live-Seite nehmen.

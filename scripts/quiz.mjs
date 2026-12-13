@@ -83,6 +83,10 @@ function validate(list) {
     if (!t.work && !t.title) problems.push(`${n}: "work" oder "title" fehlt`);
     if (!videoIdFrom(t.url)) problems.push(`${n}: ungültiger YouTube-Link "${t.url}"`);
     if (t.end && Number(t.end) <= Number(t.start || 0)) problems.push(`${n}: "end" liegt vor "start"`);
+    if (t.mix) {
+      if (!videoIdFrom(t.mix.url)) problems.push(`${n}: ungültiger YouTube-Link im Mix "${t.mix.url}"`);
+      if (!(Number(t.mix.at) > Number(t.start || 0))) problems.push(`${n}: "mix.at" (Sekunde im ersten Video) muss nach "start" liegen`);
+    }
   });
   return problems;
 }
@@ -92,29 +96,38 @@ async function check(file, { fillDuration = true } = {}) {
   const problems = validate(list);
   let changed = false;
   console.log(`\nPrüfe "${list.title}" (${(list.tracks || []).length} Tracks)\n`);
-  for (const [i, t] of (list.tracks || []).entries()) {
-    const id = videoIdFrom(t.url);
-    if (!id) continue;
+  // Ein Track kann ein zweites Video haben ("mix") – beide werden gleich geprüft.
+  const checkVideo = async (v, n, label) => {
+    const id = videoIdFrom(v.url);
+    if (!id) return;
     const info = await oembed(id);
-    const label = `${String(i + 1).padStart(2)}. ${t.work || t.title}`;
     if (!info.ok) {
-      problems.push(`Track ${i + 1}: ${info.reason} (${id})`);
-      console.log(`✗ ${label}\n     ${info.reason} – ${t.url}`);
-      continue;
+      problems.push(`${n}: ${info.reason} (${id})`);
+      console.log(`✗ ${label}\n     ${info.reason} – ${v.url}`);
+      return;
     }
     const yt = ytInfo(id);
     if (yt && yt.unavailable) {
-      problems.push(`Track ${i + 1}: in diesem Land nicht abspielbar (${id})`);
-      console.log(`✗ ${label}\n     Nicht abspielbar (Ländersperre/gelöscht) – ${t.url}`);
-      continue;
+      problems.push(`${n}: in diesem Land nicht abspielbar (${id})`);
+      console.log(`✗ ${label}\n     Nicht abspielbar (Ländersperre/gelöscht) – ${v.url}`);
+      return;
     }
     if (yt && !yt.embeddable) {
-      problems.push(`Track ${i + 1}: Einbetten verboten (${id})`);
-      console.log(`✗ ${label}\n     Einbetten verboten – ${t.url}`);
-      continue;
+      problems.push(`${n}: Einbetten verboten (${id})`);
+      console.log(`✗ ${label}\n     Einbetten verboten – ${v.url}`);
+      return;
     }
-    if (fillDuration && yt && yt.duration && t.duration !== yt.duration) { t.duration = yt.duration; changed = true; }
-    console.log(`✓ ${label}\n     YouTube: "${info.title}" – ${info.author_name}${t.duration ? ` – ${Math.floor(t.duration / 60)}:${String(t.duration % 60).padStart(2, '0')}` : ''}`);
+    if (fillDuration && yt && yt.duration && v.duration !== yt.duration) { v.duration = yt.duration; changed = true; }
+    console.log(`✓ ${label}\n     YouTube: "${info.title}" – ${info.author_name}${v.duration ? ` – ${Math.floor(v.duration / 60)}:${String(v.duration % 60).padStart(2, '0')}` : ''}`);
+  };
+  for (const [i, t] of (list.tracks || []).entries()) {
+    await checkVideo(t, `Track ${i + 1}`, `${String(i + 1).padStart(2)}. ${t.work || t.title}`);
+    if (t.mix) {
+      await checkVideo(t.mix, `Track ${i + 1} (Mix)`, `    ↪ Mix: ${t.mix.title || 'zweites Stück'}`);
+      if (t.duration && Number(t.mix.at) + Number(t.mix.fade || 8) > t.duration) {
+        problems.push(`Track ${i + 1}: Überblendung (mix.at + mix.fade) reicht über das Ende des ersten Videos hinaus`);
+      }
+    }
   }
   if (changed) { await writeJSON(file, list); console.log('\n(Dauer ergänzt und Datei gespeichert)'); }
   if (problems.length) {
