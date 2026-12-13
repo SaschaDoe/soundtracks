@@ -1,0 +1,342 @@
+{
+  "title": "Marvel",
+  "theme": "marvel",
+  "description": "Marvel abseits der großen Fanfare: Stücke, die überraschend gut ankamen – von schwer nach leicht, das berühmteste Thema kommt erst ganz am Schluss.",
+  "tracks": [
+    {
+      "work": "Eternals",
+      "title": "Across the Oceans of Time",
+      "type": "Film",
+      "year": 2021,
+      "composer": "Ramin Djawadi",
+      "url": "https://www.youtube.com/watch?v=mGS_Ctd0S9I",
+      "start": 0,
+      "hint": "Zehn Unsterbliche leben seit 7000 Jahren unerkannt unter den Menschen.",
+      "trivia": [
+        "Der Film von Oscar-Preisträgerin Chloé Zhao („Nomadland“) war der erste MCU-Film, der bei Rotten Tomatoes als „rotten“ eingestuft wurde – die Musik wurde trotzdem viel gelobt.",
+        "Ramin Djawadi ist vor allem für „Game of Thrones“ und „Westworld“ bekannt.",
+        "Für Djawadi war es eine Rückkehr: Er taucht in dieser Liste noch einmal auf – mit dem allerersten MCU-Film.",
+        "Zur Besetzung gehören Gemma Chan, Richard Madden, Angelina Jolie und Salma Hayek."
+      ],
+      "duration": 232
+    },
+    {
+      "work": "Thor – The Dark Kingdom",
+      "workOriginal": "Thor: The Dark World",
+      "title": "Into Eternity",
+      "type": "Film",
+      "year": 2013,
+      "composer": "Brian Tyler",
+      "url": "https://www.youtube.com/watch?v=v4FB-7aGWcc",
+      "start": 0,
+      "hint": "Eine Königin wird auf einem brennenden Boot verabschiedet.",
+      "trivia": [
+        "Das Stück begleitet die Trauerfeier für Thors Mutter Frigga (Rene Russo) – für viele die schönste Szene eines sonst wenig geliebten Films.",
+        "Brian Tyler sprang ein, nachdem der ursprünglich vorgesehene Komponist Carter Burwell das Projekt verlassen hatte.",
+        "Regie führte Alan Taylor, der zuvor mehrere Folgen von „Game of Thrones“ gedreht hatte.",
+        "Mit diesem Film bekam auch das Marvel-Studios-Logo erstmals eine eigene Fanfare – ebenfalls von Brian Tyler."
+      ],
+      "duration": 221
+    },
+    {
+      "work": "Iron Man 3",
+      "title": "Can You Dig It (Iron Man 3 Main Titles)",
+      "type": "Film",
+      "year": 2013,
+      "composer": "Brian Tyler",
+      "url": "https://www.youtube.com/watch?v=OsSHmKU0t7w",
+      "start": 0,
+      "hint": "Klingt nach alter Krimiserie – gehört aber zu einem Mann in einer Rüstung.",
+      "trivia": [
+        "Das Big-Band-Stück läuft über dem Abspann, der im Retro-Stil alter Krimiserien-Vorspänne Szenen aus allen drei Filmen der Reihe zeigt.",
+        "Regie führte Shane Black, der mit Robert Downey Jr. schon „Kiss Kiss Bang Bang“ gedreht hatte – und wie fast immer bei ihm spielt der Film an Weihnachten.",
+        "Der Film spielte weltweit mehr als 1,2 Milliarden Dollar ein.",
+        "Zweiter Auftritt von Brian Tyler in dieser Liste – nach „Thor – The Dark Kingdom“ aus demselben Jahr."
+      ],
+      "duration": 162
+    },
+    {
+      "work": "Marvel's Daredevil",
+      "workOriginal": "Daredevil",
+      "title": "Main Title",
+      "type": "Serie",
+      "year": 2015,
+      "composer": "John Paesano & Braden Kimball",
+      "url": "https://www.youtube.com/watch?v=H_ZHrEkDzFk",
+      "start": 0,
+      "hint": "Im Vorspann fließt eine rote Flüssigkeit über eine ganze Stadt.",
+      "trivia": [
+        "Die Netflix-Serie mit Charlie Cox als blindem Anwalt Matt Murdock galt als Beweis, dass Marvel auch düster und hart kann.",
+        "Vincent D'Onofrio spielt den Gangsterboss Wilson Fisk alias Kingpin.",
+        "Nach drei Staffeln war 2018 Schluss – 2025 ging es bei Disney+ mit „Daredevil: Born Again“ weiter, wieder mit Cox und D'Onofrio.",
+        "Komponist John Paesano taucht in dieser Liste noch einmal auf – bei einem anderen Helden aus New York."
+      ],
+      "duration": 65
+    },
+    {
+      "work": "Iron Man",
+      "title": "Driving with the Top Down",
+      "type": "Film",
+      "year": 2008,
+      "composer": "Ramin Djawadi",
+      "url": "https://www.youtube.com/watch?v=I9PhfUsFvj0",
+      "start": 0,
+      "hint": "Mit diesem Film fing 2008 alles an.",
+      "trivia": [
+        "Der erste Film des Marvel Cinematic Universe – Regisseur Jon Favreau wollte für Tony Stark E-Gitarren statt eines klassischen Orchester-Heldenthemas.",
+        "An der Gitarre ist Tom Morello von Rage Against the Machine zu hören, der im Film auch einen kurzen Auftritt als Terrorist hat.",
+        "Ramin Djawadi wurde drei Jahre später mit der Titelmelodie von „Game of Thrones“ weltberühmt.",
+        "Robert Downey Jr. galt damals als riskante Besetzung – die Rolle wurde sein großes Comeback."
+      ],
+      "duration": 193
+    },
+    {
+      "work": "Moon Knight",
+      "title": "Moon Knight",
+      "type": "Serie",
+      "year": 2022,
+      "composer": "Hesham Nazih",
+      "url": "https://www.youtube.com/watch?v=2uJYMlMdqeI",
+      "start": 60,
+      "mix": {
+        "url": "https://www.youtube.com/watch?v=4_vtOKcfCG8",
+        "title": "El Melouk",
+        "artist": "Ahmed Saad feat. 3enba & Double Zuksh",
+        "start": 20,
+        "at": 100,
+        "fade": 10,
+        "duration": 250
+      },
+      "hint": "Zwei Stücke aus derselben Serie: Ein Museumsshop-Verkäufer in London, der nachts sein Bein ans Bett kettet.",
+      "trivia": [
+        "Oscar Isaac spielt einen Mann mit dissoziativer Identitätsstörung: den schüchternen Steven Grant und den Söldner Marc Spector – Avatar des ägyptischen Mondgottes Khonshu.",
+        "Der ägyptische Regisseur Mohamed Diab holte seinen Landsmann Hesham Nazih – für den Komponisten war es das erste große englischsprachige Projekt.",
+        "Das zweite Stück ist „El Melouk“ („Die Könige“), ein ägyptischer Hit von 2021 – eine Mischung aus Mahraganat (elektronischer Straßenmusik) und Rap.",
+        "Es setzt am Ende von Folge 2 ein, als sich der Vorhang zum Blick auf die Pyramiden von Gizeh öffnet, und läuft dann über den Abspann; ausgesucht hat es Mohamed Diab selbst."
+      ],
+      "duration": 131
+    },
+    {
+      "work": "Marvel's Spider-Man",
+      "title": "Spider-Man",
+      "type": "Spiel",
+      "year": 2018,
+      "composer": "John Paesano",
+      "url": "https://www.youtube.com/watch?v=B_jPNlVeZNQ",
+      "start": 0,
+      "hint": "Kein Film: Diesen Helden steuert man selbst durch Manhattan.",
+      "trivia": [
+        "Das PS4-Spiel von Insomniac Games verkaufte sich in den ersten drei Tagen mehr als 3,3 Millionen Mal.",
+        "Peter Parker ist hier schon 23 und seit acht Jahren Spider-Man; gesprochen wird er im Original von Yuri Lowenthal.",
+        "John Paesano schrieb auch die Musik zur Serie „Daredevil“ – und zu den Fortsetzungen „Miles Morales“ und „Spider-Man 2“."
+      ],
+      "duration": 207
+    },
+    {
+      "work": "Doctor Strange",
+      "title": "The Master of the Mystic End Credits",
+      "type": "Film",
+      "year": 2016,
+      "composer": "Michael Giacchino",
+      "url": "https://www.youtube.com/watch?v=nnt61QlNQ4E",
+      "start": 0,
+      "hint": "Cembalo, Sitar und E-Gitarre – für einen Chirurgen, dessen Hände bei einem Unfall zerstört werden.",
+      "trivia": [
+        "Die Abspannmusik klingt absichtlich nach Psychedelic Rock der 60er – der Zeit, in der Steve Ditko die Figur erfand (1963).",
+        "Benedict Cumberbatch spielt den arroganten Neurochirurgen Stephen Strange; Regie führte Scott Derrickson.",
+        "Mit diesem Film bekam das Marvel-Studios-Logo eine neue Fanfare – ebenfalls von Michael Giacchino.",
+        "Giacchino vertonte danach auch die „Spider-Man“-Trilogie mit Tom Holland."
+      ],
+      "duration": 231
+    },
+    {
+      "work": "Captain America: The First Avenger",
+      "title": "Star Spangled Man",
+      "type": "Film",
+      "year": 2011,
+      "composer": "Alan Menken (Text: David Zippel)",
+      "url": "https://www.youtube.com/watch?v=Go_Xzb3ZN4M",
+      "start": 0,
+      "hint": "Ein Supersoldat – der erst einmal nur Kriegsanleihen verkaufen darf.",
+      "trivia": [
+        "Der Song ist von Disney-Legende Alan Menken („Arielle“, „Die Schöne und das Biest“, „Aladdin“); mit Texter David Zippel schrieb er auch die Songs für „Hercules“.",
+        "Im Film tingelt Steve Rogers damit als Werbefigur durch die USA – inklusive Tänzerinnen und einem Hitler-Darsteller, den er jeden Abend k. o. schlägt.",
+        "Die eigentliche Filmmusik stammt von Alan Silvestri.",
+        "In der Serie „The Falcon and the Winter Soldier“ kehrt der Song als Marschkapellen-Version für den neuen Captain America John Walker zurück."
+      ],
+      "duration": 173
+    },
+    {
+      "work": "Agatha All Along",
+      "title": "The Ballad of the Witches' Road (Sacred Chant Version)",
+      "type": "Serie",
+      "year": 2024,
+      "composer": "Kristen Anderson-Lopez & Robert Lopez",
+      "url": "https://www.youtube.com/watch?v=VnjYeJ5blxo",
+      "start": 0,
+      "hint": "Die Nachbarin aus einer anderen Marvel-Serie bekommt ihre eigene.",
+      "trivia": [
+        "Das Songwriter-Ehepaar schrieb „Let It Go“ aus „Die Eiskönigin“ – und taucht in dieser Liste weiter hinten noch einmal auf.",
+        "Die Ballade zieht sich in mehreren Versionen durch die Serie – vom Hexengesang über eine Rockversion bis zur Pop-Version von Japanese Breakfast.",
+        "Kathryn Hahn spielt die Hexe Agatha Harkness; im Hexenzirkel singen u. a. Broadway-Star Patti LuPone und Debra Jo Rupp mit."
+      ],
+      "duration": 201
+    },
+    {
+      "work": "Loki",
+      "title": "TVA",
+      "type": "Serie",
+      "year": 2021,
+      "composer": "Natalie Holt",
+      "url": "https://www.youtube.com/watch?v=183tEhupiSQ",
+      "start": 0,
+      "hint": "Eine Behörde, die Zeitlinien stutzt – mit sehr viel Papierkram.",
+      "trivia": [
+        "TVA steht für „Time Variance Authority“, die Zeitbehörde, die Loki (Tom Hiddleston) verhaftet.",
+        "Das unheimliche Jaulen ist ein Theremin – ein Instrument, das man spielt, ohne es zu berühren.",
+        "Natalie Holt war zuvor aus einem ganz anderen Grund bekannt: 2013 bewarf sie als Bratschistin im Finale von „Britain's Got Talent“ Juror Simon Cowell mit Eiern.",
+        "Owen Wilson spielt den TVA-Agenten Mobius, der von einem Jetski träumt."
+      ],
+      "duration": 145
+    },
+    {
+      "work": "Spider-Man: Across the Spider-Verse",
+      "title": "Across the Spider-Verse (Start a Band)",
+      "type": "Animationsfilm",
+      "year": 2023,
+      "composer": "Daniel Pemberton",
+      "url": "https://www.youtube.com/watch?v=DGwW4EHgV6o",
+      "start": 0,
+      "hint": "Der Held ist animiert, heißt nicht Peter – und der Film hört mittendrin auf.",
+      "trivia": [
+        "Das Stück läuft im Finale, als Gwen Stacy ihr eigenes Team zusammenstellt, um Miles Morales zu retten – dann kommt der Cliffhanger.",
+        "Der Titel spielt auf Gwen an: Die Schlagzeugerin steigt zu Beginn aus ihrer Band aus – am Ende gründet sie ihre eigene.",
+        "Daniel Pemberton mischt Orchester mit Synthesizern und Plattenspieler-Scratches.",
+        "Der Vorgänger „A New Universe“ (2018) gewann den Oscar als bester Animationsfilm."
+      ],
+      "duration": 235
+    },
+    {
+      "work": "Black Panther",
+      "title": "Wakanda",
+      "type": "Film",
+      "year": 2018,
+      "composer": "Ludwig Göransson (feat. Baaba Maal)",
+      "url": "https://www.youtube.com/watch?v=SKRVqrOp-Uk",
+      "start": 0,
+      "hint": "Ein verborgenes Königreich – und ein sehr seltenes Metall.",
+      "trivia": [
+        "Der Schwede Ludwig Göransson reiste für die Musik in den Senegal und begleitete den Sänger Baaba Maal auf Tour – dessen Stimme eröffnet das Stück.",
+        "Die Filmmusik gewann den Oscar – „Black Panther“ war der erste Marvel-Studios-Film mit Oscars (insgesamt drei).",
+        "Göransson und Regisseur Ryan Coogler kennen sich seit dem Studium; einen zweiten Oscar bekam Göransson für „Oppenheimer“.",
+        "Chadwick Boseman, der König T'Challa spielte, starb 2020 mit nur 43 Jahren."
+      ],
+      "duration": 141
+    },
+    {
+      "work": "Guardians of the Galaxy Vol. 3",
+      "title": "Dog Days Are Over",
+      "type": "Film",
+      "year": 2023,
+      "composer": "Florence + the Machine",
+      "url": "https://www.youtube.com/watch?v=iWOyfLBYtuU",
+      "start": 0,
+      "hint": "Am Ende tanzen alle – sogar die, die sonst nie tanzen.",
+      "trivia": [
+        "Der Song von 2008 läuft am Ende des Films, als auf Knowhere alle zusammen tanzen – auch Drax, der Tanzen bis dahin immer abgelehnt hat.",
+        "Sängerin Florence Welch filmte sich, wie sie beim Anschauen der Szene in Tränen ausbricht.",
+        "Im Mittelpunkt des Films steht Rockets Vorgeschichte als Versuchstier.",
+        "Es war James Gunns letzter Marvel-Film – zu dem Zeitpunkt war er bereits Co-Chef der DC Studios."
+      ],
+      "duration": 219
+    },
+    {
+      "work": "X-Men '97",
+      "title": "X-Men '97 Theme",
+      "type": "Serie",
+      "year": 2024,
+      "composer": "The Newton Brothers (Originalthema: Haim Saban & Shuki Levy)",
+      "url": "https://www.youtube.com/watch?v=EkIlM0lYtT0",
+      "start": 0,
+      "hint": "Zeichentrick – und die Fortsetzung einer Serie aus den 90ern.",
+      "trivia": [
+        "Die Disney+-Serie setzt die Zeichentrickserie „X-Men“ (1992–1997) direkt fort – mit dem alten Titelthema in neuem Arrangement.",
+        "Das Thema taucht auch im MCU auf: in „Doctor Strange in the Multiverse of Madness“ bei Professor X und im Finale von „Ms. Marvel“.",
+        "The Newton Brothers heißen in Wirklichkeit Andy Grush und Taylor Stewart – Brüder sind sie nicht.",
+        "Offiziell wird das Originalthema den Produzenten Haim Saban und Shuki Levy zugeschrieben – geschrieben hat es laut Wikipedia Ron Wasserman, der damals bei Saban unter Vertrag stand."
+      ],
+      "duration": 79
+    },
+    {
+      "work": "Deadpool & Wolverine",
+      "title": "Bye Bye Bye",
+      "type": "Film",
+      "year": 2024,
+      "composer": "*NSYNC",
+      "url": "https://www.youtube.com/watch?v=C27NShgTQE4",
+      "start": 0,
+      "hint": "Im Vorspann wird zu diesem Boyband-Hit getanzt – und sehr blutig gekämpft.",
+      "trivia": [
+        "Im Vorspann tanzt Deadpool die Original-Choreografie, während er Agenten der TVA mit Wolverines Knochen erledigt.",
+        "Getanzt hat nicht Ryan Reynolds, sondern der Tänzer Nick Pauley – im Netz als „Dancepool“ gefeiert.",
+        "Der Song von 2000 kam durch den Film nach 24 Jahren zurück in die Charts.",
+        "Mit über 1,3 Milliarden Dollar wurde es der bis dahin erfolgreichste Film mit R-Rating."
+      ],
+      "duration": 202
+    },
+    {
+      "work": "WandaVision",
+      "title": "Agatha All Along",
+      "type": "Serie",
+      "year": 2021,
+      "composer": "Kristen Anderson-Lopez & Robert Lopez",
+      "url": "https://www.youtube.com/watch?v=P8u8md-NiHM",
+      "start": 0,
+      "hint": "Der Text verrät, wer schuld ist – gesucht ist aber die Serie.",
+      "trivia": [
+        "Der Song läuft am Ende von Folge 7 und enthüllt im Stil eines Sitcom-Vorspanns, dass Nachbarin Agnes in Wahrheit die Hexe Agatha Harkness ist.",
+        "Gesungen wird er von Agatha-Darstellerin Kathryn Hahn selbst – aufgenommen wegen Corona per Zoom; im Männerchor singt Komponist Robert Lopez mit.",
+        "Vorbild waren die Titelmelodien von „The Munsters“ und „The Addams Family“.",
+        "Der gut einminütige Song wurde zum Meme, stand auf Platz 1 der iTunes-Soundtrack-Charts und gewann 2021 einen Emmy.",
+        "Er gab der Nachfolgeserie von 2024 ihren Titel – die Filmmusik zu „WandaVision“ schrieb übrigens Christophe Beck, der gleich noch einmal drankommt."
+      ],
+      "duration": 66
+    },
+    {
+      "work": "Ant-Man",
+      "title": "Theme from Ant-Man",
+      "type": "Film",
+      "year": 2015,
+      "composer": "Christophe Beck",
+      "url": "https://www.youtube.com/watch?v=O_5NwVy8L5M",
+      "start": 0,
+      "hint": "Bonus: ein Einbrecher, ein Anzug und sehr viele Insekten.",
+      "trivia": [
+        "Die Musik klingt bewusst nach Gaunerkomödie – „Ant-Man“ ist im Kern ein Heist-Film.",
+        "Paul Rudd spielt den Einbrecher Scott Lang, Michael Douglas den Erfinder Hank Pym.",
+        "Ursprünglich sollte Edgar Wright Regie führen; nach seinem Ausstieg übernahm Peyton Reed.",
+        "Christophe Beck schrieb auch die Filmmusik zu „Die Eiskönigin“ und zur Serie „Buffy“."
+      ],
+      "duration": 166
+    },
+    {
+      "work": "Marvel's The Avengers",
+      "workOriginal": "The Avengers",
+      "title": "The Avengers",
+      "type": "Film",
+      "year": 2012,
+      "composer": "Alan Silvestri",
+      "url": "https://www.youtube.com/watch?v=XNCQZ0wxphY",
+      "start": 0,
+      "trivia": [
+        "Das Thema, das jeder kennt – deshalb erst ganz am Schluss.",
+        "Der erste Film, der an seinem US-Startwochenende mehr als 200 Millionen Dollar einspielte.",
+        "Alan Silvestri („Zurück in die Zukunft“, „Forrest Gump“) hatte zuvor „Captain America: The First Avenger“ vertont und kehrte für „Infinity War“ und „Endgame“ zurück.",
+        "Regie führte Joss Whedon; nach dem Abspann sitzen die erschöpften Helden beim Schawarma."
+      ],
+      "duration": 127
+    }
+  ],
+  "created": "2026-12-13",
+  "id": "2026-12-13-marvel"
+}
